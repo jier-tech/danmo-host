@@ -26,18 +26,19 @@ danmo-host/
 
 ## 方式一：远程一行命令安装（无需克隆仓库）
 
-> 将下方 `<OWNER>` 替换为你的 GitHub 用户名或组织名。
+仓库地址：https://github.com/jier-tech/danmo-host  
+最新版本下载页：https://github.com/jier-tech/danmo-host/releases/latest
 
 ### Windows (PowerShell)
 
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/<OWNER>/danmo-host/main/install.ps1))) -Repo "<OWNER>/danmo-host" -ExtensionId <你的32位扩展ID>
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/jier-tech/danmo-host/main/install.ps1))) -ExtensionId <你的32位扩展ID>
 ```
 
 ### macOS / Linux (Terminal)
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/<OWNER>/danmo-host/main/install.sh | sh -s -- --repo "<OWNER>/danmo-host" --extension-id <你的32位扩展ID>
+curl -fsSL https://raw.githubusercontent.com/jier-tech/danmo-host/main/install.sh | sh -s -- --extension-id <你的32位扩展ID>
 ```
 
 脚本会自动把文件安装到固定用户目录，避免删除临时文件后失效：
@@ -46,7 +47,7 @@ curl -fsSL https://raw.githubusercontent.com/<OWNER>/danmo-host/main/install.sh 
 
 ## 方式二：下载 ZIP 或 Git Clone 本地安装
 
-1. 在 GitHub 点击 **Code → Download ZIP** 并解压（或 `git clone`）。
+1. 前往 [Releases](https://github.com/jier-tech/danmo-host/releases/latest) 下载源码压缩包（或在 GitHub 点击 **Code → Download ZIP**）并解压，或执行 `git clone https://github.com/jier-tech/danmo-host.git`。
 2. 在解压后的目录执行：
 
 ### Windows (PowerShell)
