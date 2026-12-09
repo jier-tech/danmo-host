@@ -1,0 +1,15 @@
+{
+  "name": "danmo-host",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-build standalone Chrome Native Messaging Host (com.danmo.host)",
+  "scripts": {
+    "install:host": "node scripts/register-native-host.mjs --verify-install",
+    "verify:host": "node scripts/register-native-host.mjs --check",
+    "uninstall:host": "node scripts/register-native-host.mjs --uninstall"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
