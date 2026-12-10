@@ -34,9 +34,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/constants.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/constants.js
 var require_constants = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/constants.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/constants.js"(exports2, module2) {
     "use strict";
     var BINARY_TYPES = ["nodebuffer", "arraybuffer", "fragments"];
     var hasBlob = typeof Blob !== "undefined";
@@ -57,9 +57,9 @@ var require_constants = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/buffer-util.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/buffer-util.js
 var require_buffer_util = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/buffer-util.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/buffer-util.js"(exports2, module2) {
     "use strict";
     var { websocketMask, websocketUnmask } = require("http");
     var {
@@ -145,9 +145,9 @@ var require_buffer_util = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/limiter.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/limiter.js
 var require_limiter = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/limiter.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/limiter.js"(exports2, module2) {
     "use strict";
     var kDone = /* @__PURE__ */ Symbol("kDone");
     var kRun = /* @__PURE__ */ Symbol("kRun");
@@ -195,9 +195,9 @@ var require_limiter = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/permessage-deflate.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/permessage-deflate.js
 var require_permessage_deflate = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
     "use strict";
     var zlib = require("zlib");
     var bufferUtil = require_buffer_util();
@@ -577,9 +577,9 @@ var require_permessage_deflate = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/validation.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/validation.js
 var require_validation = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/validation.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/validation.js"(exports2, module2) {
     "use strict";
     var { isUtf8 } = require("buffer");
     var { hasBlob } = require_constants();
@@ -778,9 +778,9 @@ var require_validation = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/receiver.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/receiver.js
 var require_receiver = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/receiver.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/receiver.js"(exports2, module2) {
     "use strict";
     var { Writable: Writable2 } = require("stream");
     var PerMessageDeflate2 = require_permessage_deflate();
@@ -1412,9 +1412,9 @@ var require_receiver = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/sender.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/sender.js
 var require_sender = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/sender.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/sender.js"(exports2, module2) {
     "use strict";
     var { Duplex } = require("stream");
     var { randomFillSync } = require("crypto");
@@ -1908,9 +1908,9 @@ var require_sender = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/event-target.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/event-target.js
 var require_event_target = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/event-target.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/event-target.js"(exports2, module2) {
     "use strict";
     var { kForOnEventAttribute, kListener } = require_constants();
     var kCode = /* @__PURE__ */ Symbol("kCode");
@@ -2137,9 +2137,9 @@ var require_event_target = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/extension.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/extension.js
 var require_extension = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/extension.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/extension.js"(exports2, module2) {
     "use strict";
     var { tokenChars } = require_validation();
     function push(dest, name, elem) {
@@ -2290,9 +2290,9 @@ var require_extension = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket.js
 var require_websocket = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events");
     var https = require("https");
@@ -3232,9 +3232,9 @@ var require_websocket = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/stream.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/stream.js
 var require_stream = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/stream.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/stream.js"(exports2, module2) {
     "use strict";
     var WebSocket2 = require_websocket();
     var { Duplex } = require("stream");
@@ -3330,9 +3330,9 @@ var require_stream = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/subprotocol.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/subprotocol.js
 var require_subprotocol = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/subprotocol.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/subprotocol.js"(exports2, module2) {
     "use strict";
     var { tokenChars } = require_validation();
     function parse2(header) {
@@ -3375,9 +3375,9 @@ var require_subprotocol = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket-server.js
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket-server.js
 var require_websocket_server = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket-server.js"(exports2, module2) {
+  "node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket-server.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events");
     var http2 = require("http");
@@ -3780,8 +3780,720 @@ var require_websocket_server = __commonJS({
 });
 
 // packages/gateway/src/cli.ts
-var import_node_fs10 = __toESM(require("node:fs"), 1);
-var import_node_path12 = __toESM(require("node:path"), 1);
+var import_node_fs12 = __toESM(require("node:fs"), 1);
+var import_node_path14 = __toESM(require("node:path"), 1);
+
+// packages/shared/src/diagram-converters.ts
+function detectArtifactFormat(filePath) {
+  const lower = filePath.trim().toLowerCase();
+  if (lower.endsWith(".markmap.md")) return "markmap";
+  if (lower.endsWith(".drawio.xml") || lower.endsWith(".drawio") || lower.endsWith(".dio")) return "drawio";
+  if (lower.endsWith(".excalidraw")) return "excalidraw";
+  if (lower.endsWith(".canvas")) return "canvas";
+  if (lower.endsWith(".tldr")) return "tldr";
+  if (lower.endsWith(".xmind")) return "xmind";
+  if (lower.endsWith(".opml")) return "opml";
+  if (lower.endsWith(".mmd") || lower.endsWith(".mermaid")) return "mermaid";
+  return null;
+}
+function estimateLineWidth(line, fontSize = 15) {
+  let units = 0;
+  for (const ch of line) {
+    const code = ch.codePointAt(0) ?? 0;
+    if (code >= 11904 && code <= 40959 || code >= 44032 && code <= 55215 || code >= 63744 && code <= 64255 || code >= 65280 && code <= 65519) {
+      units += 1.02;
+    } else {
+      units += 0.58;
+    }
+  }
+  return Math.ceil(units * fontSize);
+}
+function wrapText(raw, maxCharsWidthPx, fontSize = 15) {
+  const paragraphs = raw.replace(/\r\n/g, "\n").split("\n");
+  const lines = [];
+  for (const para of paragraphs) {
+    if (!para.trim()) {
+      lines.push("");
+      continue;
+    }
+    let current = "";
+    for (const ch of para) {
+      const next = current + ch;
+      if (current && estimateLineWidth(next, fontSize) > maxCharsWidthPx) {
+        lines.push(current);
+        current = ch === " " ? "" : ch;
+      } else {
+        current = next;
+      }
+    }
+    if (current) lines.push(current);
+  }
+  return lines.length ? lines : [""];
+}
+function measureBox(text, fontSize = 15, minW = 140, maxW = 360, padX = 28, padY = 20) {
+  const lines = wrapText(text.trim(), maxW - padX, fontSize);
+  const maxLineW = lines.reduce((acc, line) => Math.max(acc, estimateLineWidth(line, fontSize)), 0);
+  const width = Math.max(minW, Math.min(maxW, maxLineW + padX));
+  const lineHeight = Math.ceil(fontSize * 1.4);
+  const height = Math.max(48, lines.length * lineHeight + padY);
+  return { width, height, wrapped: lines.join("\n"), lines };
+}
+function hashSeed(input) {
+  let h = 2166136261;
+  for (let i = 0; i < input.length; i += 1) {
+    h ^= input.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return Math.abs(h) || 1;
+}
+var LEVEL_PALETTE = [
+  { stroke: "#1e40af", fill: "#dbeafe", drawioFill: "#dbeafe", drawioStroke: "#2563eb" },
+  { stroke: "#0f766e", fill: "#ccfbf1", drawioFill: "#ccfbf1", drawioStroke: "#0d9488" },
+  { stroke: "#7c2d12", fill: "#ffedd5", drawioFill: "#ffedd5", drawioStroke: "#ea580c" },
+  { stroke: "#6d28d9", fill: "#ede9fe", drawioFill: "#ede9fe", drawioStroke: "#7c3aed" },
+  { stroke: "#be123c", fill: "#ffe4e6", drawioFill: "#ffe4e6", drawioStroke: "#e11d48" },
+  { stroke: "#374151", fill: "#f3f4f6", drawioFill: "#f3f4f6", drawioStroke: "#4b5563" }
+];
+function paletteAt(level) {
+  return LEVEL_PALETTE[Math.abs(level) % LEVEL_PALETTE.length];
+}
+function stripMindmapDelimiters(raw) {
+  const s = raw.trim();
+  const patterns = [
+    [/^\(\(([\s\S]+)\)\)$/, "ellipse"],
+    [/^\(\[([\s\S]+)\]\)$/, "rectangle"],
+    [/^\(([\s\S]+)\)$/, "rectangle"],
+    [/^\{\{([\s\S]+)\}\}$/, "diamond"],
+    [/^\{([\s\S]+)\}$/, "diamond"],
+    [/^\[\[([\s\S]+)\]\]$/, "rectangle"],
+    [/^\[([\s\S]+)\]$/, "rectangle"],
+    [/^root\(\(([\s\S]+)\)\)$/i, "ellipse"],
+    [/^root\(([\s\S]+)\)$/i, "rectangle"],
+    [/^root\[([\s\S]+)\]$/i, "rectangle"]
+  ];
+  for (const [re, shape] of patterns) {
+    const m = re.exec(s);
+    if (m) return { label: m[1].trim().replace(/^["']|["']$/g, ""), shape };
+  }
+  return { label: s.replace(/^["']|["']$/g, ""), shape: "rectangle" };
+}
+function parseMermaidMindmap(lines) {
+  const nodes = [];
+  const edges = [];
+  const stack = [];
+  let counter = 0;
+  for (const rawLine of lines) {
+    if (!rawLine.trim() || rawLine.trim().startsWith("%%") || /^\s*mindmap\b/i.test(rawLine)) continue;
+    const indent = rawLine.length - rawLine.trimStart().length;
+    const trimmed = rawLine.trim();
+    if (/^::icon\(/i.test(trimmed) || /^:::/i.test(trimmed)) continue;
+    while (stack.length > 0 && stack[stack.length - 1].indent >= indent) {
+      stack.pop();
+    }
+    const parent = stack[stack.length - 1];
+    const level = parent ? parent.level + 1 : 0;
+    const id = `mm-${++counter}`;
+    const { label, shape } = stripMindmapDelimiters(trimmed);
+    nodes.push({ id, label, shape, level });
+    if (parent) {
+      edges.push({ from: parent.id, to: id });
+    }
+    stack.push({ indent, id, level });
+  }
+  return { nodes, edges, direction: "LR" };
+}
+function parseMermaidTimeline(lines) {
+  const nodes = [];
+  const edges = [];
+  let titleId = null;
+  let sectionId = null;
+  let prevPeriodId = null;
+  let counter = 0;
+  for (const rawLine of lines) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith("%%") || /^timeline\b/i.test(line)) continue;
+    const titleMatch = /^title\s+(.+)$/i.exec(line);
+    if (titleMatch) {
+      titleId = `tl-${++counter}`;
+      nodes.push({ id: titleId, label: titleMatch[1].trim(), shape: "ellipse", level: 0 });
+      continue;
+    }
+    const secMatch = /^section\s+(.+)$/i.exec(line);
+    if (secMatch) {
+      sectionId = `tl-${++counter}`;
+      nodes.push({ id: sectionId, label: secMatch[1].trim(), shape: "rectangle", level: 1 });
+      if (titleId) edges.push({ from: titleId, to: sectionId });
+      prevPeriodId = null;
+      continue;
+    }
+    const parts = line.split(/\s*:\s*/).map((p) => p.trim()).filter(Boolean);
+    if (parts.length > 0) {
+      const periodId = `tl-${++counter}`;
+      nodes.push({ id: periodId, label: parts[0], shape: "rectangle", level: sectionId ? 2 : 1 });
+      if (sectionId) {
+        edges.push({ from: sectionId, to: periodId });
+      } else if (prevPeriodId) {
+        edges.push({ from: prevPeriodId, to: periodId });
+      } else if (titleId) {
+        edges.push({ from: titleId, to: periodId });
+      }
+      prevPeriodId = periodId;
+      for (let i = 1; i < parts.length; i += 1) {
+        const eventId = `tl-${++counter}`;
+        nodes.push({ id: eventId, label: parts[i], shape: "rectangle", level: sectionId ? 3 : 2 });
+        edges.push({ from: periodId, to: eventId });
+      }
+    }
+  }
+  return { nodes, edges, direction: "LR" };
+}
+function parseFlowchartNodeToken(token) {
+  const clean = token.trim();
+  const match = /^([A-Za-z0-9_-]+)\s*(\(\([\s\S]+\)\)|\(\[[\s\S]+\]\)|\[\[[\s\S]+\]\]|\{\{[\s\S]+\}\}|\[[\s\S]+\]|\([\s\S]+\)|\{[\s\S]+\})?$/.exec(clean);
+  if (!match) {
+    const id2 = clean.replace(/[^A-Za-z0-9_-]/g, "_") || "node";
+    return { id: id2, label: clean, shape: "rectangle" };
+  }
+  const id = match[1];
+  const rawBracket = match[2];
+  if (!rawBracket) return { id, shape: "rectangle" };
+  const { label, shape } = stripMindmapDelimiters(rawBracket);
+  return { id, label: label.replace(/<br\s*\/?>/gi, "\n"), shape };
+}
+function parseMermaidFlowchart(lines) {
+  let direction = "TB";
+  const nodeMap = /* @__PURE__ */ new Map();
+  const edges = [];
+  const ensureNode = (tok) => {
+    const parsed = parseFlowchartNodeToken(tok);
+    const existing = nodeMap.get(parsed.id);
+    if (!existing) {
+      nodeMap.set(parsed.id, {
+        id: parsed.id,
+        label: parsed.label ?? parsed.id,
+        shape: parsed.shape,
+        level: 0
+      });
+    } else if (parsed.label && existing.label === existing.id) {
+      existing.label = parsed.label;
+      existing.shape = parsed.shape;
+    }
+    return parsed.id;
+  };
+  for (const rawLine of lines) {
+    const line = rawLine.trim().replace(/;$/, "");
+    if (!line || line.startsWith("%%") || /^(?:subgraph|end|classDef|class|style|linkStyle|click)\b/i.test(line)) {
+      continue;
+    }
+    const header = /^(?:flowchart|graph)\s+(LR|RL|TD|TB|BT)\b/i.exec(line);
+    if (header) {
+      const dir = header[1].toUpperCase();
+      direction = dir === "LR" || dir === "RL" ? "LR" : "TB";
+      continue;
+    }
+    const edgeRe = /^(.+?)\s*(?:--\s*([^->|]+?)\s*-->|(-->|==>|-\.->|---)\s*(?:\|([^|]+)\|)?)\s*(.+)$/;
+    const edgeMatch = edgeRe.exec(line);
+    if (edgeMatch) {
+      const leftPart = edgeMatch[1].trim();
+      const inlineLabel = edgeMatch[2]?.trim();
+      const arrowToken = edgeMatch[3] ?? "-->";
+      const pipeLabel = edgeMatch[4]?.trim();
+      const rightPart = edgeMatch[5].trim();
+      const fromId = ensureNode(leftPart);
+      const toId = ensureNode(rightPart);
+      edges.push({
+        from: fromId,
+        to: toId,
+        label: inlineLabel || pipeLabel || void 0,
+        dashed: arrowToken.includes(".")
+      });
+      continue;
+    }
+    if (/^[A-Za-z0-9_-]+\s*[[({]/.test(line)) {
+      ensureNode(line);
+    }
+  }
+  const nodes = Array.from(nodeMap.values());
+  const inDegree = /* @__PURE__ */ new Map();
+  const children = /* @__PURE__ */ new Map();
+  for (const n of nodes) {
+    inDegree.set(n.id, 0);
+    children.set(n.id, []);
+  }
+  for (const e of edges) {
+    children.get(e.from)?.push(e.to);
+    inDegree.set(e.to, (inDegree.get(e.to) ?? 0) + 1);
+  }
+  const queue = nodes.filter((n) => (inDegree.get(n.id) ?? 0) === 0).map((n) => n.id);
+  if (queue.length === 0 && nodes.length > 0) queue.push(nodes[0].id);
+  const visited = new Set(queue);
+  while (queue.length > 0) {
+    const id = queue.shift();
+    const parentLevel = nodeMap.get(id)?.level ?? 0;
+    for (const childId of children.get(id) ?? []) {
+      const child = nodeMap.get(childId);
+      if (child && !visited.has(childId)) {
+        child.level = parentLevel + 1;
+        visited.add(childId);
+        queue.push(childId);
+      }
+    }
+  }
+  return { nodes, edges, direction };
+}
+function layoutParsedGraph(nodes, edges, direction) {
+  if (nodes.length === 0) return;
+  for (const node2 of nodes) {
+    const measured = measureBox(node2.label, node2.level === 0 ? 17 : 14, 140, 320);
+    node2.width = measured.width;
+    node2.height = measured.height;
+  }
+  const levels = /* @__PURE__ */ new Map();
+  for (const node2 of nodes) {
+    const list = levels.get(node2.level) ?? [];
+    list.push(node2);
+    levels.set(node2.level, list);
+  }
+  const sortedLevels = Array.from(levels.keys()).sort((a, b) => a - b);
+  const parentOf = /* @__PURE__ */ new Map();
+  for (const e of edges) {
+    if (!parentOf.has(e.to)) parentOf.set(e.to, e.from);
+  }
+  const orderIndex = /* @__PURE__ */ new Map();
+  for (const lvl of sortedLevels) {
+    const list = levels.get(lvl);
+    if (lvl > 0) {
+      list.sort((a, b) => {
+        const pa = parentOf.get(a.id);
+        const pb = parentOf.get(b.id);
+        return (orderIndex.get(pa ?? "") ?? 9999) - (orderIndex.get(pb ?? "") ?? 9999);
+      });
+    }
+    list.forEach((n, idx) => orderIndex.set(n.id, idx));
+  }
+  const gapMajor = 90;
+  const gapMinor = 36;
+  if (direction === "LR") {
+    let curX = 60;
+    for (const lvl of sortedLevels) {
+      const col = levels.get(lvl);
+      const colWidth = col.reduce((m, n) => Math.max(m, n.width ?? 160), 160);
+      const totalH = col.reduce((s, n) => s + (n.height ?? 60), 0) + Math.max(0, col.length - 1) * gapMinor;
+      let curY = -totalH / 2;
+      for (const n of col) {
+        n.x = curX;
+        n.y = curY;
+        curY += (n.height ?? 60) + gapMinor;
+      }
+      curX += colWidth + gapMajor;
+    }
+  } else {
+    let curY = 60;
+    for (const lvl of sortedLevels) {
+      const row = levels.get(lvl);
+      const rowHeight = row.reduce((m, n) => Math.max(m, n.height ?? 60), 60);
+      const totalW = row.reduce((s, n) => s + (n.width ?? 160), 0) + Math.max(0, row.length - 1) * gapMinor;
+      let curX = -totalW / 2;
+      for (const n of row) {
+        n.x = curX;
+        n.y = curY;
+        curX += (n.width ?? 160) + gapMinor;
+      }
+      curY += rowHeight + gapMajor;
+    }
+  }
+  const minX = Math.min(...nodes.map((n) => n.x ?? 0));
+  const minY = Math.min(...nodes.map((n) => n.y ?? 0));
+  for (const n of nodes) {
+    n.x = Math.round((n.x ?? 0) - minX + 60);
+    n.y = Math.round((n.y ?? 0) - minY + 60);
+  }
+}
+function mermaidToExcalidraw(mermaidSource) {
+  const lines = mermaidSource.replace(/\r\n/g, "\n").split("\n");
+  const firstMeaningful = lines.find((l) => l.trim() && !l.trim().startsWith("%%"))?.trim() ?? "";
+  let parsed;
+  if (/^mindmap\b/i.test(firstMeaningful)) {
+    parsed = parseMermaidMindmap(lines);
+  } else if (/^timeline\b/i.test(firstMeaningful)) {
+    parsed = parseMermaidTimeline(lines);
+  } else {
+    parsed = parseMermaidFlowchart(lines);
+  }
+  if (parsed.nodes.length === 0) {
+    const textLines = lines.map((l) => l.trim()).filter((l) => l && !l.startsWith("%%"));
+    parsed = {
+      direction: "TB",
+      nodes: textLines.slice(0, 30).map((label, i) => ({
+        id: `n-${i + 1}`,
+        label,
+        shape: "rectangle",
+        level: i
+      })),
+      edges: textLines.slice(1, 30).map((_, i) => ({ from: `n-${i + 1}`, to: `n-${i + 2}` }))
+    };
+  }
+  layoutParsedGraph(parsed.nodes, parsed.edges, parsed.direction);
+  const now = Date.now();
+  const elements = [];
+  const shapeById = /* @__PURE__ */ new Map();
+  for (const node2 of parsed.nodes) {
+    const pal = paletteAt(node2.level);
+    const fontSize = node2.level === 0 ? 17 : 14;
+    const measured = measureBox(node2.label, fontSize, 140, 320);
+    const width = node2.width ?? measured.width;
+    const height = node2.height ?? measured.height;
+    const x = node2.x ?? 60;
+    const y = node2.y ?? 60;
+    const shapeId = `ex-node-${node2.id}`;
+    const textId = `ex-text-${node2.id}`;
+    const shapeEl = {
+      id: shapeId,
+      type: node2.shape,
+      x,
+      y,
+      width,
+      height,
+      angle: 0,
+      strokeColor: pal.stroke,
+      backgroundColor: pal.fill,
+      fillStyle: "solid",
+      strokeWidth: 2,
+      strokeStyle: "solid",
+      roughness: 1,
+      opacity: 100,
+      groupIds: [],
+      frameId: null,
+      roundness: node2.shape === "rectangle" ? { type: 3 } : { type: 2 },
+      seed: hashSeed(shapeId),
+      version: 1,
+      versionNonce: hashSeed(shapeId + ":v"),
+      isDeleted: false,
+      boundElements: [{ id: textId, type: "text" }],
+      updated: now,
+      link: null,
+      locked: false
+    };
+    const textHeight = measured.lines.length * Math.ceil(fontSize * 1.35);
+    const textEl = {
+      id: textId,
+      type: "text",
+      x: x + 10,
+      y: y + Math.max(6, Math.round((height - textHeight) / 2)),
+      width: Math.max(40, width - 20),
+      height: textHeight,
+      angle: 0,
+      strokeColor: "#1f2937",
+      backgroundColor: "transparent",
+      fillStyle: "solid",
+      strokeWidth: 1,
+      strokeStyle: "solid",
+      roughness: 0,
+      opacity: 100,
+      groupIds: [],
+      frameId: null,
+      roundness: null,
+      seed: hashSeed(textId),
+      version: 1,
+      versionNonce: hashSeed(textId + ":v"),
+      isDeleted: false,
+      boundElements: null,
+      updated: now,
+      link: null,
+      locked: false,
+      text: measured.wrapped,
+      originalText: measured.wrapped,
+      fontSize,
+      fontFamily: 1,
+      textAlign: "center",
+      verticalAlign: "middle",
+      containerId: shapeId,
+      lineHeight: 1.35
+    };
+    shapeById.set(node2.id, shapeEl);
+    elements.push(shapeEl, textEl);
+  }
+  parsed.edges.forEach((edge, idx) => {
+    const fromEl = shapeById.get(edge.from);
+    const toEl = shapeById.get(edge.to);
+    if (!fromEl || !toEl) return;
+    const arrowId = `ex-edge-${idx + 1}`;
+    let startX;
+    let startY;
+    let endX;
+    let endY;
+    if (parsed.direction === "LR") {
+      startX = fromEl.x + fromEl.width;
+      startY = fromEl.y + fromEl.height / 2;
+      endX = toEl.x;
+      endY = toEl.y + toEl.height / 2;
+    } else {
+      startX = fromEl.x + fromEl.width / 2;
+      startY = fromEl.y + fromEl.height;
+      endX = toEl.x + toEl.width / 2;
+      endY = toEl.y;
+    }
+    const dx = endX - startX;
+    const dy = endY - startY;
+    const arrowBound = [];
+    let labelEl = null;
+    if (edge.label) {
+      const labelId = `${arrowId}-label`;
+      arrowBound.push({ id: labelId, type: "text" });
+      const lw = Math.max(40, estimateLineWidth(edge.label, 12) + 12);
+      labelEl = {
+        id: labelId,
+        type: "text",
+        x: Math.round(startX + dx / 2 - lw / 2),
+        y: Math.round(startY + dy / 2 - 12),
+        width: lw,
+        height: 20,
+        angle: 0,
+        strokeColor: "#4b5563",
+        backgroundColor: "#ffffff",
+        fillStyle: "solid",
+        strokeWidth: 1,
+        strokeStyle: "solid",
+        roughness: 0,
+        opacity: 100,
+        groupIds: [],
+        frameId: null,
+        roundness: null,
+        seed: hashSeed(labelId),
+        version: 1,
+        versionNonce: hashSeed(labelId + ":v"),
+        isDeleted: false,
+        boundElements: null,
+        updated: now,
+        link: null,
+        locked: false,
+        text: edge.label,
+        originalText: edge.label,
+        fontSize: 12,
+        fontFamily: 1,
+        textAlign: "center",
+        verticalAlign: "middle",
+        containerId: arrowId,
+        lineHeight: 1.25
+      };
+    }
+    const arrowEl = {
+      id: arrowId,
+      type: "arrow",
+      x: Math.round(startX),
+      y: Math.round(startY),
+      width: Math.abs(Math.round(dx)),
+      height: Math.abs(Math.round(dy)),
+      angle: 0,
+      strokeColor: "#475569",
+      backgroundColor: "transparent",
+      fillStyle: "solid",
+      strokeWidth: 2,
+      strokeStyle: edge.dashed ? "dashed" : "solid",
+      roughness: 1,
+      opacity: 100,
+      groupIds: [],
+      frameId: null,
+      roundness: { type: 2 },
+      seed: hashSeed(arrowId),
+      version: 1,
+      versionNonce: hashSeed(arrowId + ":v"),
+      isDeleted: false,
+      boundElements: arrowBound.length ? arrowBound : null,
+      updated: now,
+      link: null,
+      locked: false,
+      points: [
+        [0, 0],
+        [Math.round(dx), Math.round(dy)]
+      ],
+      startBinding: { elementId: fromEl.id, focus: 0, gap: 4 },
+      endBinding: { elementId: toEl.id, focus: 0, gap: 4 },
+      startArrowhead: null,
+      endArrowhead: "arrow"
+    };
+    fromEl.boundElements = [...fromEl.boundElements ?? [], { id: arrowId, type: "arrow" }];
+    toEl.boundElements = [...toEl.boundElements ?? [], { id: arrowId, type: "arrow" }];
+    elements.push(arrowEl);
+    if (labelEl) elements.push(labelEl);
+  });
+  return {
+    type: "excalidraw",
+    version: 2,
+    source: "https://github.com/jier-tech/danmo",
+    elements,
+    appState: {
+      gridSize: null,
+      viewBackgroundColor: "#ffffff"
+    },
+    files: {}
+  };
+}
+function escapeXmlAttr(value) {
+  return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+}
+function drawioShapeStyle(shape, level, customColor) {
+  const pal = paletteAt(level);
+  const fill = customColor || pal.drawioFill;
+  const stroke = customColor ? "#334155" : pal.drawioStroke;
+  let base = "rounded=1;whiteSpace=wrap;html=1;arcSize=12;";
+  if (shape === "rect") base = "rounded=0;whiteSpace=wrap;html=1;";
+  else if (shape === "ellipse") base = "ellipse;whiteSpace=wrap;html=1;";
+  else if (shape === "diamond") base = "rhombus;whiteSpace=wrap;html=1;";
+  else if (shape === "pill") base = "rounded=1;whiteSpace=wrap;html=1;arcSize=50;";
+  const fontSize = level === 0 ? 15 : 13;
+  const fontStyle = level === 0 ? 1 : 0;
+  return `${base}fillColor=${fill};strokeColor=${stroke};strokeWidth=1.5;fontColor=#0f172a;fontSize=${fontSize};fontStyle=${fontStyle};align=left;verticalAlign=middle;spacing=10;`;
+}
+function jsonTreeToDrawio(input) {
+  const direction = input.direction === "TB" ? "TB" : "LR";
+  const title = input.title?.trim() || "Diagram";
+  const positioned = [];
+  const edges = [];
+  if (input.root) {
+    let seq = 0;
+    const gapX = 90;
+    const gapY = 24;
+    const buildLayout = (node2, level) => {
+      const id = node2.id?.trim() || `n_${++seq}`;
+      const combined = node2.detail ? `${node2.label}
+${node2.detail}` : node2.label;
+      const measured = measureBox(combined, level === 0 ? 15 : 13, 150, 380, 28, 22);
+      const kids = (node2.children ?? []).map((child) => buildLayout(child, level + 1));
+      const kidsSpan = kids.length ? kids.reduce((acc, k) => acc + k.subtreeSpan, 0) + (kids.length - 1) * gapY : 0;
+      const ownSpan = direction === "LR" ? measured.height : measured.width;
+      return {
+        id,
+        node: node2,
+        level,
+        width: measured.width,
+        height: measured.height,
+        subtreeSpan: Math.max(ownSpan, kidsSpan),
+        children: kids
+      };
+    };
+    const rootLayout = buildLayout(input.root, 0);
+    const levelSize = /* @__PURE__ */ new Map();
+    const collectLevelSizes = (ln) => {
+      const dim = direction === "LR" ? ln.width : ln.height;
+      levelSize.set(ln.level, Math.max(levelSize.get(ln.level) ?? 0, dim));
+      ln.children.forEach(collectLevelSizes);
+    };
+    collectLevelSizes(rootLayout);
+    const levelOffset = /* @__PURE__ */ new Map();
+    let accOffset = 60;
+    const maxLevel = Math.max(...Array.from(levelSize.keys()), 0);
+    for (let l = 0; l <= maxLevel; l += 1) {
+      levelOffset.set(l, accOffset);
+      accOffset += (levelSize.get(l) ?? 160) + gapX;
+    }
+    let edgeSeq = 0;
+    const place = (ln, spanStart) => {
+      const major = levelOffset.get(ln.level) ?? 60;
+      const ownSpan = direction === "LR" ? ln.height : ln.width;
+      const minor = Math.round(spanStart + (ln.subtreeSpan - ownSpan) / 2);
+      positioned.push({
+        id: ln.id,
+        label: ln.node.label,
+        detail: ln.node.detail,
+        color: ln.node.color,
+        shape: ln.node.shape,
+        level: ln.level,
+        x: direction === "LR" ? major : minor,
+        y: direction === "LR" ? minor : major,
+        width: ln.width,
+        height: ln.height
+      });
+      let cursor = spanStart;
+      for (const child of ln.children) {
+        edges.push({ id: `e_${++edgeSeq}`, from: ln.id, to: child.id });
+        place(child, cursor);
+        cursor += child.subtreeSpan + gapY;
+      }
+    };
+    place(rootLayout, 60);
+  } else if (Array.isArray(input.nodes) && input.nodes.length > 0) {
+    const graphNodes = input.nodes.map((n) => ({
+      id: n.id,
+      label: n.detail ? `${n.label}
+${n.detail}` : n.label,
+      shape: n.shape === "ellipse" ? "ellipse" : n.shape === "diamond" ? "diamond" : "rectangle",
+      level: 0
+    }));
+    const graphEdges = (input.edges ?? []).map((e) => ({
+      from: e.from,
+      to: e.to,
+      label: e.label,
+      dashed: e.dashed
+    }));
+    const needsAutoLayout = input.nodes.some((n) => typeof n.x !== "number" || typeof n.y !== "number");
+    if (needsAutoLayout) {
+      layoutParsedGraph(graphNodes, graphEdges, direction);
+    }
+    input.nodes.forEach((n, idx) => {
+      const auto = graphNodes[idx];
+      const measured = measureBox(n.detail ? `${n.label}
+${n.detail}` : n.label, 13, 150, 360);
+      positioned.push({
+        id: n.id,
+        label: n.label,
+        detail: n.detail,
+        color: n.color,
+        shape: n.shape,
+        level: auto?.level ?? 0,
+        x: typeof n.x === "number" ? n.x : auto?.x ?? 60,
+        y: typeof n.y === "number" ? n.y : auto?.y ?? 60,
+        width: typeof n.width === "number" ? n.width : measured.width,
+        height: typeof n.height === "number" ? n.height : measured.height
+      });
+    });
+    (input.edges ?? []).forEach((e, idx) => {
+      edges.push({
+        id: e.id || `e_${idx + 1}`,
+        from: e.from,
+        to: e.to,
+        label: e.label,
+        dashed: e.dashed
+      });
+    });
+  }
+  const cellsXml = [
+    '        <mxCell id="0" />',
+    '        <mxCell id="1" parent="0" />'
+  ];
+  for (const node2 of positioned) {
+    const htmlValue = node2.detail ? `<b>${escapeXmlAttr(node2.label)}</b><br/>${escapeXmlAttr(node2.detail).replace(/\n/g, "<br/>")}` : escapeXmlAttr(node2.label).replace(/\n/g, "<br/>");
+    const style = drawioShapeStyle(node2.shape, node2.level, node2.color);
+    cellsXml.push(
+      `        <mxCell id="${escapeXmlAttr(node2.id)}" value="${escapeXmlAttr(htmlValue)}" style="${style}" vertex="1" parent="1">`,
+      `          <mxGeometry x="${Math.round(node2.x)}" y="${Math.round(node2.y)}" width="${Math.round(node2.width)}" height="${Math.round(node2.height)}" as="geometry" />`,
+      "        </mxCell>"
+    );
+  }
+  const exitEntry = direction === "LR" ? "exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" : "exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;";
+  for (const edge of edges) {
+    const style = `edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748b;strokeWidth=1.5;endArrow=block;endFill=1;${edge.dashed ? "dashed=1;" : ""}${exitEntry}`;
+    const valueAttr = edge.label ? ` value="${escapeXmlAttr(edge.label)}"` : ' value=""';
+    cellsXml.push(
+      `        <mxCell id="${escapeXmlAttr(edge.id)}"${valueAttr} style="${style}" edge="1" parent="1" source="${escapeXmlAttr(edge.from)}" target="${escapeXmlAttr(edge.to)}">`,
+      '          <mxGeometry relative="1" as="geometry" />',
+      "        </mxCell>"
+    );
+  }
+  const modified = (/* @__PURE__ */ new Date()).toISOString();
+  return [
+    `<mxfile host="danmo" modified="${modified}" agent="Danmo" version="24.0.0" type="device">`,
+    `  <diagram id="danmo-diagram-1" name="${escapeXmlAttr(title)}">`,
+    '    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">',
+    "      <root>",
+    ...cellsXml,
+    "      </root>",
+    "    </mxGraphModel>",
+    "  </diagram>",
+    "</mxfile>",
+    ""
+  ].join("\n");
+}
 
 // packages/shared/src/index.ts
 var DANMO_HOST_REPO = "jier-tech/danmo-host";
@@ -3805,6 +4517,106 @@ function normalizeLoopbackHostForTunnel(rawHost) {
   if (IPV4_LOOPBACK_RE.test(bare)) return bare;
   return null;
 }
+var GATEWAY_TOOL_DEFINITIONS = [
+  {
+    name: "reader_open_artifact",
+    description: "Notify the Danmo Chrome Extension Reader Suite to auto-open (or refresh) a workspace diagram/mindmap/document artifact in wide-screen mode with all nodes auto-expanded and fitted to the viewport.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        filePath: {
+          type: "string",
+          description: "Absolute path (or path relative to root) of the artifact file in the workspace."
+        },
+        root: {
+          type: "string",
+          description: "Optional workspace root directory path."
+        },
+        autoExpand: {
+          type: "boolean",
+          description: "Expand all mindmap/canvas nodes and fit to viewport (default true)."
+        },
+        title: {
+          type: "string",
+          description: "Optional display title for the artifact."
+        }
+      },
+      required: ["filePath"],
+      additionalProperties: false
+    }
+  },
+  {
+    name: "diagram_generate_excalidraw",
+    description: "Convert Mermaid syntax (mindmap, timeline, flowchart/graph) into a standard .excalidraw JSON file with automatic non-overlapping layout, save it to the workspace, and auto-open it in the Danmo Reader Suite.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        mermaid: {
+          type: "string",
+          description: "Mermaid diagram source (e.g. mindmap, timeline, flowchart LR/TD)."
+        },
+        filePath: {
+          type: "string",
+          description: "Target .excalidraw file path to write."
+        },
+        root: {
+          type: "string",
+          description: "Optional workspace root directory (used to resolve relative filePath)."
+        },
+        autoOpen: {
+          type: "boolean",
+          description: "Automatically open the generated .excalidraw file in the Reader Suite (default true)."
+        }
+      },
+      required: ["mermaid", "filePath"],
+      additionalProperties: false
+    }
+  },
+  {
+    name: "diagram_generate_drawio",
+    description: "Convert a concise JSON tree (root + children) or node/edge graph into a standard .drawio (mxGraphModel XML) file with automatic non-overlapping layout, save it to the workspace, and auto-open it in the Danmo Reader Suite.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        filePath: {
+          type: "string",
+          description: "Target .drawio file path to write."
+        },
+        root: {
+          type: "string",
+          description: "Optional workspace root directory (used to resolve relative filePath)."
+        },
+        title: {
+          type: "string",
+          description: "Diagram tab title."
+        },
+        direction: {
+          type: "string",
+          enum: ["LR", "TB"],
+          description: "Layout direction: LR (left-to-right, default) or TB (top-to-bottom)."
+        },
+        tree: {
+          type: "object",
+          description: "Hierarchical tree root node: { id?, label, detail?, color?, shape?, children?: [...] }."
+        },
+        nodes: {
+          type: "array",
+          description: "Alternative flat graph nodes: [{ id, label, detail?, color?, shape?, x?, y?, width?, height? }]."
+        },
+        edges: {
+          type: "array",
+          description: "Alternative flat graph edges: [{ id?, from, to, label?, dashed? }]."
+        },
+        autoOpen: {
+          type: "boolean",
+          description: "Automatically open the generated .drawio file in the Reader Suite (default true)."
+        }
+      },
+      required: ["filePath"],
+      additionalProperties: false
+    }
+  }
+];
 var BROWSER_TOOL_DEFINITIONS = [
   {
     name: "browser_get_active_tab",
@@ -3882,10 +4694,12 @@ var BROWSER_TOOL_DEFINITIONS = [
 
 // packages/gateway/src/gateway-server.ts
 var import_node_crypto9 = __toESM(require("node:crypto"), 1);
+var import_node_fs11 = __toESM(require("node:fs"), 1);
 var import_node_http = __toESM(require("node:http"), 1);
 var import_node_net3 = __toESM(require("node:net"), 1);
+var import_node_path13 = __toESM(require("node:path"), 1);
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/wrapper.mjs
+// node_modules/.pnpm/ws@8.23.1/node_modules/ws/wrapper.mjs
 var import_stream = __toESM(require_stream(), 1);
 var import_extension = __toESM(require_extension(), 1);
 var import_permessage_deflate = __toESM(require_permessage_deflate(), 1);
@@ -3896,7 +4710,7 @@ var import_websocket = __toESM(require_websocket(), 1);
 var import_websocket_server = __toESM(require_websocket_server(), 1);
 var wrapper_default = import_websocket.default;
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/jsonrpc.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/jsonrpc.js
 var CANCEL_REQUEST_METHOD = "$/cancel_request";
 function treatSessionNotFoundAsSuccess(method, response, success) {
   if (method !== "session/close" && method !== "session/delete") {
@@ -4840,7 +5654,7 @@ function protocolErrorResponse(error2) {
   };
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/stream-limits.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/stream-limits.js
 var DEFAULT_MAX_MESSAGE_BYTES = 32 * 1024 * 1024;
 var MessageTooLargeError = class extends Error {
   maxMessageBytes;
@@ -4899,7 +5713,7 @@ var MessageBuffer = class {
   }
 };
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/line-buffer.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/line-buffer.js
 var newline = 10;
 var carriageReturn = 13;
 var LineBuffer = class {
@@ -4986,7 +5800,7 @@ function stripCarriageReturn(line) {
   return line[line.byteLength - 1] === carriageReturn ? line.subarray(0, -1) : line;
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/stream.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/stream.js
 function failureAfterQueued() {
   let waiting;
   return {
@@ -5116,7 +5930,7 @@ function ndJsonStream(output, input, options = {}) {
   return { readable, writable };
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/schema/index.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/schema/index.js
 var AGENT_METHODS = {
   initialize: "initialize",
   authenticate: "authenticate",
@@ -5147,7 +5961,7 @@ var CLIENT_METHODS = {
 };
 var PROTOCOL_VERSION = 1;
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js
 var util_exports = {};
 __export(util_exports, {
   BIGINT_FORMAT_RANGES: () => BIGINT_FORMAT_RANGES,
@@ -5384,10 +6198,10 @@ function mergeDefs(...defs) {
 function cloneDef(schema) {
   return mergeDefs(schema._zod.def);
 }
-function getElementAtPath(obj, path13) {
-  if (!path13)
+function getElementAtPath(obj, path15) {
+  if (!path15)
     return obj;
-  return path13.reduce((acc, key) => acc?.[key], obj);
+  return path15.reduce((acc, key) => acc?.[key], obj);
 }
 function promiseAllObject(promisesObj) {
   const keys = Object.keys(promisesObj);
@@ -5727,11 +6541,11 @@ function explicitlyAborted(x, startIndex = 0) {
   }
   return false;
 }
-function prefixIssues(path13, issues) {
+function prefixIssues(path15, issues) {
   return issues.map((iss) => {
     var _a3;
     (_a3 = iss).path ?? (_a3.path = []);
-    iss.path.unshift(path13);
+    iss.path.unshift(path15);
     return iss;
   });
 }
@@ -6003,7 +6817,7 @@ function constantCatch(value) {
   return fn;
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/core.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/core.js
 var _a;
 var NEVER = /* @__PURE__ */ Object.freeze({
   status: "aborted"
@@ -6124,7 +6938,7 @@ function config(newConfig) {
   return globalConfig;
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/errors.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/errors.js
 function _getMessage() {
   const internals = this._zod;
   internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer, 2));
@@ -6192,16 +7006,16 @@ function flattenError(error2, mapper = (issue2) => issue2.message) {
 }
 function formatError(error2, mapper = (issue2) => issue2.message) {
   const fieldErrors = { _errors: [] };
-  const processError = (error3, path13 = []) => {
+  const processError = (error3, path15 = []) => {
     for (const issue2 of error3.issues) {
       if (issue2.code === "invalid_union" && issue2.errors.length) {
-        issue2.errors.map((issues) => processError({ issues }, [...path13, ...issue2.path]));
+        issue2.errors.map((issues) => processError({ issues }, [...path15, ...issue2.path]));
       } else if (issue2.code === "invalid_key") {
-        processError({ issues: issue2.issues }, [...path13, ...issue2.path]);
+        processError({ issues: issue2.issues }, [...path15, ...issue2.path]);
       } else if (issue2.code === "invalid_element") {
-        processError({ issues: issue2.issues }, [...path13, ...issue2.path]);
+        processError({ issues: issue2.issues }, [...path15, ...issue2.path]);
       } else {
-        const fullpath = [...path13, ...issue2.path];
+        const fullpath = [...path15, ...issue2.path];
         if (fullpath.length === 0) {
           fieldErrors._errors.push(mapper(issue2));
         } else {
@@ -6239,7 +7053,7 @@ function formatError(error2, mapper = (issue2) => issue2.message) {
   return fieldErrors;
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/parse.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/parse.js
 function finalizeParams(callee, params) {
   return { callee: params?.callee ?? callee, Err: params?.Err };
 }
@@ -6387,7 +7201,7 @@ var _safeDecodeAsync = (_Err) => async (schema, value, _ctx) => {
   return _safeParseAsync(_Err)(schema, value, _ctx);
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js
 var cuid = /^[cC][0-9a-z]{6,}$/;
 var cuid2 = /^[0-9a-z]+$/;
 var ulid = /^[0-7][0-9A-HJKMNP-TV-Za-hjkmnp-tv-z]{25}$/;
@@ -6446,7 +7260,7 @@ var _null = /^null$/i;
 var lowercase = /^[^A-Z]*$/;
 var uppercase = /^[^a-z]*$/;
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/checks.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/checks.js
 var $ZodCheck = /* @__PURE__ */ $constructor("$ZodCheck", (inst, def) => {
   var _a3;
   inst._zod ?? (inst._zod = {});
@@ -6766,7 +7580,7 @@ var $ZodCheckOverwrite = /* @__PURE__ */ $constructor("$ZodCheckOverwrite", (ins
   };
 });
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/doc.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/doc.js
 var Doc = class {
   constructor(args = [], closed = {}) {
     this.content = [];
@@ -6807,14 +7621,14 @@ ${content.join("\n")}
   }
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/versions.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/versions.js
 var version = {
   major: 4,
   minor: 6,
   patch: 7
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/schemas.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/schemas.js
 var $ZodType = /* @__PURE__ */ $constructor("$ZodType", (inst, def) => {
   var _a3;
   inst ?? (inst = {});
@@ -8398,7 +9212,7 @@ function handleRefineResult(result, payload, input, inst) {
   }
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/memoizer.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/memoizer.js
 var $ZodCyclicError = class extends Error {
   constructor() {
     super(`Cannot parse a reference cycle that closes through a transform`);
@@ -8672,7 +9486,7 @@ function isBackEdge(ctx, value) {
   return backEdges !== void 0 && isRef(value) && backEdges.has(value);
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/locales/en.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/locales/en.js
 var error = () => {
   const Sizable = {
     string: { unit: "characters", verb: "to have" },
@@ -8797,7 +9611,7 @@ function en_default() {
   };
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/registries.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/registries.js
 var _a2;
 var $ZodRegistry = class {
   constructor() {
@@ -8845,7 +9659,7 @@ function registry() {
 (_a2 = globalThis).__zod_globalRegistry ?? (_a2.__zod_globalRegistry = registry());
 var globalRegistry = globalThis.__zod_globalRegistry;
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/api.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/api.js
 function snapshotChecks(def) {
   if (def.checks)
     def.checks = [...def.checks];
@@ -9360,7 +10174,7 @@ function _check(fn, params) {
   return ch;
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/to-json-schema.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/to-json-schema.js
 function assignProps(target, ...sources) {
   for (const source of sources) {
     for (const key of Reflect.ownKeys(source)) {
@@ -9890,7 +10704,7 @@ var createStandardJSONSchemaMethod = (schema, io, processors = {}) => (params) =
   return finalize(ctx, schema);
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/json-schema-processors.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/json-schema-processors.js
 var narrowMin = (agg, key, value) => {
   if (agg[key] === void 0 || value > agg[key])
     agg[key] = value;
@@ -10428,7 +11242,7 @@ var optionalProcessor = (schema, ctx, _json, params) => {
   seen.ref = def.innerType;
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/errors.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/errors.js
 var _installedErrorProtos = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod(proto, key, make) {
   Object.defineProperty(proto, key, {
@@ -10473,7 +11287,7 @@ var ZodRealError = /* @__PURE__ */ $constructor("ZodError", initializer2, void 0
   Parent: Error
 });
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/parse.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/parse.js
 var parse = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse = /* @__PURE__ */ _safeParse(ZodRealError);
@@ -10487,7 +11301,7 @@ var safeDecode = /* @__PURE__ */ _safeDecode(ZodRealError);
 var safeEncodeAsync = /* @__PURE__ */ _safeEncodeAsync(ZodRealError);
 var safeDecodeAsync = /* @__PURE__ */ _safeDecodeAsync(ZodRealError);
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/schemas.js
+// node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale() {
   if (!globalConfig.localeError)
     config(en_default());
@@ -11411,7 +12225,7 @@ function preprocess(fn, schema) {
   });
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/schema-deserialize.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/schema-deserialize.js
 var skippedItem = /* @__PURE__ */ Symbol("skippedItem");
 function defaultOnError(schema, fallback) {
   return schema.catch(fallback);
@@ -11521,7 +12335,7 @@ function untaggedFallback(schema, key, rule) {
   });
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/schema/zod.gen.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/schema/zod.gen.js
 var zRequestId = union([wideInt(), string2()]).nullable();
 var zSessionId = string2();
 var zWriteTextFileRequest = object({
@@ -12799,7 +13613,7 @@ var zCancelRequestNotification = object({
   _meta: defaultOnError(record(string2(), unknown()).nullish(), () => void 0)
 });
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/app-handlers.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/app-handlers.js
 function parseParams(parser, params) {
   if (!parser) {
     return params;
@@ -12849,10 +13663,10 @@ function registerAppNotification(builder, spec, context, handler) {
   }
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/connection-access.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/connection-access.js
 var connectionContextOf = /* @__PURE__ */ Symbol("connectionContextOf");
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/stable/bindings.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/stable/bindings.js
 var initializedConnections = /* @__PURE__ */ new WeakSet();
 function agentInitializationGate(enabled) {
   return {
@@ -13799,7 +14613,7 @@ var TerminalHandle = class _TerminalHandle {
   }
 };
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/stable/acp.js
+// node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/stable/acp.js
 function ndJsonStream2(output, input, options) {
   return ndJsonStream(output, input, options);
 }
@@ -18320,16 +19134,504 @@ var BrowserBridge = class {
 };
 
 // packages/gateway/src/mcp-server.ts
-var VALID_TOOLS = new Set(BROWSER_TOOL_DEFINITIONS.map((t) => t.name));
+var import_node_fs9 = __toESM(require("node:fs"), 1);
+var import_node_path11 = __toESM(require("node:path"), 1);
+
+// packages/gateway/src/workspace-fs.ts
+var import_node_fs8 = __toESM(require("node:fs"), 1);
+var import_node_os9 = __toESM(require("node:os"), 1);
+var import_node_path10 = __toESM(require("node:path"), 1);
+
+// packages/gateway/src/office-preview.ts
+var import_promises2 = __toESM(require("node:fs/promises"), 1);
+var import_node_os8 = __toESM(require("node:os"), 1);
+var import_node_path9 = __toESM(require("node:path"), 1);
+var import_node_child_process5 = require("node:child_process");
+var import_node_url2 = require("node:url");
+var import_node_util2 = require("node:util");
+var execFileAsync2 = (0, import_node_util2.promisify)(import_node_child_process5.execFile);
+var extensions = /* @__PURE__ */ new Set(["doc", "docx", "ppt", "pptx", "xls", "xlsx", "odt", "odp", "ods"]);
+async function officePreviewPdf(name, bytes) {
+  const ext = import_node_path9.default.extname(name).slice(1).toLowerCase();
+  if (!extensions.has(ext)) throw new Error("Unsupported Office document format.");
+  const temp = await import_promises2.default.mkdtemp(import_node_path9.default.join(import_node_os8.default.tmpdir(), "danmo-office-"));
+  try {
+    const profile = import_node_path9.default.join(temp, "profile");
+    const user = import_node_path9.default.join(profile, "user");
+    await import_promises2.default.mkdir(user, { recursive: true });
+    await import_promises2.default.writeFile(import_node_path9.default.join(user, "registrymodifications.xcu"), `<?xml version="1.0" encoding="UTF-8"?><oor:items xmlns:oor="http://openoffice.org/2001/registry"><item oor:path="/org.openoffice.Office.Common/Security/Scripting"><prop oor:name="MacroSecurityLevel" oor:op="fuse"><value>3</value></prop></item><item oor:path="/org.openoffice.Office.Common/Misc"><prop oor:name="UpdateLinks" oor:op="fuse"><value>0</value></prop></item></oor:items>`);
+    const input = import_node_path9.default.join(temp, "document." + ext);
+    await import_promises2.default.writeFile(input, bytes);
+    const candidates = process.platform === "win32" ? [import_node_path9.default.join(process.env.ProgramFiles || "C:\\Program Files", "LibreOffice", "program", "soffice.com"), "soffice"] : process.platform === "darwin" ? ["/Applications/LibreOffice.app/Contents/MacOS/soffice", "soffice"] : ["soffice"];
+    let launched = false;
+    for (const candidate of candidates) {
+      try {
+        await execFileAsync2(candidate, ["-env:UserInstallation=" + (0, import_node_url2.pathToFileURL)(profile).href, "--headless", "--convert-to", "pdf", "--outdir", temp, input], { timeout: 3e4, windowsHide: true, maxBuffer: 1024 * 1024 });
+        launched = true;
+        break;
+      } catch (error2) {
+        if (error2.code === "ENOENT") continue;
+        throw new Error("Office preview conversion failed or timed out. Download the file to open it.");
+      }
+    }
+    if (!launched) throw new Error("Office preview requires LibreOffice on the gateway machine. Install LibreOffice or download the file to open it.");
+    const output = import_node_path9.default.join(temp, "document.pdf");
+    const stat = await import_promises2.default.stat(output);
+    if (stat.size > 16 * 1024 * 1024) throw new Error("Converted PDF exceeds the 16 MB preview limit.");
+    return await import_promises2.default.readFile(output);
+  } finally {
+    await import_promises2.default.rm(temp, { recursive: true, force: true });
+  }
+}
+
+// packages/gateway/src/workspace-fs.ts
+var import_node_child_process6 = require("node:child_process");
+var IGNORED_DIR_NAMES = /* @__PURE__ */ new Set([
+  "node_modules",
+  "$RECYCLE.BIN",
+  "System Volume Information",
+  "__pycache__"
+]);
+var MAX_LIST_ENTRIES = 200;
+var MAX_PREVIEW_BYTES = 8 * 1024 * 1024;
+var MAX_CHUNKED_FILE_BYTES = 512 * 1024 * 1024;
+var FILE_NAME_ORDER = new Intl.Collator(void 0, { numeric: true, sensitivity: "base" });
+var cachedDrives = null;
+function listWindowsDrives() {
+  if (process.platform !== "win32") return [];
+  const now = Date.now();
+  if (cachedDrives && now - cachedDrives.at < 3e4) {
+    return cachedDrives.drives;
+  }
+  const drives = [];
+  for (let code = 65; code <= 90; code += 1) {
+    const drive = `${String.fromCharCode(code)}:\\`;
+    try {
+      if (import_node_fs8.default.existsSync(drive)) {
+        drives.push(drive);
+      }
+    } catch {
+    }
+  }
+  cachedDrives = { at: now, drives };
+  return drives;
+}
+async function listUnixVolumes() {
+  if (process.platform === "win32") return;
+  const root = "/";
+  try {
+    if (process.platform === "darwin") {
+      const entries = await import_node_fs8.default.promises.readdir("/Volumes", { withFileTypes: true });
+      return [root, ...entries.filter((entry) => entry.isDirectory()).map((entry) => import_node_path10.default.join("/Volumes", entry.name))];
+    }
+    if (process.platform === "linux") {
+      const mounts = await import_node_fs8.default.promises.readFile("/proc/self/mountinfo", "utf8");
+      const volumes = /* @__PURE__ */ new Set([root]);
+      for (const line of mounts.split("\n")) {
+        const mount = line.split(" ")[4]?.replace(/\\([0-7]{3})/g, (_, octal) => String.fromCharCode(parseInt(octal, 8)));
+        if (mount && /^\/(?:mnt|media|run\/media)(?:\/|$)/.test(mount)) volumes.add(mount);
+      }
+      return [...volumes];
+    }
+  } catch {
+  }
+  return [root];
+}
+function getHostInfo() {
+  const isWin = process.platform === "win32";
+  return {
+    hostname: import_node_os9.default.hostname(),
+    platform: process.platform,
+    pathSep: isWin ? "\\" : "/",
+    homeDir: import_node_os9.default.homedir(),
+    defaultCwd: import_node_os9.default.homedir(),
+    drives: isWin ? listWindowsDrives() : void 0
+  };
+}
+function expandAndResolvePath(rawPath) {
+  const trimmed = import_node_path10.default.isAbsolute(rawPath) ? rawPath : rawPath.trim();
+  if (!trimmed) {
+    return import_node_os9.default.homedir();
+  }
+  let expanded = trimmed;
+  if (expanded === "~") {
+    expanded = import_node_os9.default.homedir();
+  } else if (expanded.startsWith("~/") || process.platform === "win32" && expanded.startsWith("~\\")) {
+    expanded = import_node_path10.default.join(import_node_os9.default.homedir(), expanded.slice(2));
+  }
+  if (process.platform === "win32" && /^[a-zA-Z]:$/.test(expanded)) {
+    expanded = `${expanded}\\`;
+  }
+  return import_node_path10.default.resolve(expanded);
+}
+function readGitBranchFast(dirPath) {
+  try {
+    const dotGit = import_node_path10.default.join(dirPath, ".git");
+    const stat = import_node_fs8.default.statSync(dotGit);
+    let headPath = null;
+    if (stat.isDirectory()) {
+      headPath = import_node_path10.default.join(dotGit, "HEAD");
+    } else if (stat.isFile()) {
+      const pointer = import_node_fs8.default.readFileSync(dotGit, "utf8").trim();
+      const match = /^gitdir:\s*(.+)$/i.exec(pointer);
+      if (match?.[1]) {
+        headPath = import_node_path10.default.resolve(dirPath, match[1].trim(), "HEAD");
+      }
+    }
+    if (!headPath || !import_node_fs8.default.existsSync(headPath)) return void 0;
+    const head = import_node_fs8.default.readFileSync(headPath, "utf8").trim();
+    const refMatch = /^ref:\s*refs\/heads\/(.+)$/.exec(head);
+    if (refMatch?.[1]) return refMatch[1].trim();
+    if (/^[0-9a-f]{7,40}$/i.test(head)) return head.slice(0, 7);
+    return void 0;
+  } catch {
+    return void 0;
+  }
+}
+function detectProjectMetadata(dirPath) {
+  const tags = [];
+  let gitBranch;
+  try {
+    if (import_node_fs8.default.existsSync(import_node_path10.default.join(dirPath, ".git"))) {
+      tags.push("git");
+      gitBranch = readGitBranchFast(dirPath);
+    }
+    if (import_node_fs8.default.existsSync(import_node_path10.default.join(dirPath, "pnpm-workspace.yaml")) || import_node_fs8.default.existsSync(import_node_path10.default.join(dirPath, "pnpm-lock.yaml"))) {
+      tags.push("pnpm");
+    } else if (import_node_fs8.default.existsSync(import_node_path10.default.join(dirPath, "package.json"))) {
+      tags.push("node");
+    } else if (import_node_fs8.default.existsSync(import_node_path10.default.join(dirPath, "pyproject.toml")) || import_node_fs8.default.existsSync(import_node_path10.default.join(dirPath, "requirements.txt"))) {
+      tags.push("py");
+    } else if (import_node_fs8.default.existsSync(import_node_path10.default.join(dirPath, "Cargo.toml"))) {
+      tags.push("rust");
+    } else if (import_node_fs8.default.existsSync(import_node_path10.default.join(dirPath, "go.mod"))) {
+      tags.push("go");
+    }
+  } catch {
+  }
+  return {
+    isProject: tags.length > 0,
+    projectTag: tags.length > 0 ? tags.slice(0, 2).join(" \xB7 ") : void 0,
+    gitBranch
+  };
+}
+function validateWorkspacePath(rawPath) {
+  const trimmed = rawPath.trim();
+  if (!trimmed) {
+    return {
+      ok: false,
+      code: "INVALID_CWD",
+      error: "Workspace path is empty."
+    };
+  }
+  let resolved;
+  try {
+    resolved = expandAndResolvePath(rawPath);
+  } catch (err) {
+    return {
+      ok: false,
+      code: "INVALID_CWD",
+      error: err instanceof Error ? err.message : "Invalid workspace path."
+    };
+  }
+  try {
+    const stat = import_node_fs8.default.statSync(resolved);
+    if (!stat.isDirectory()) {
+      return {
+        ok: false,
+        code: "NOT_DIRECTORY",
+        error: `Path is not a directory: ${resolved}`
+      };
+    }
+    import_node_fs8.default.accessSync(resolved, import_node_fs8.default.constants.R_OK);
+  } catch (err) {
+    const code = err?.code;
+    if (code === "ENOENT" || code === "ENOTDIR") {
+      return {
+        ok: false,
+        code: "NOT_FOUND",
+        error: `Directory does not exist: ${resolved}`
+      };
+    }
+    if (code === "EACCES" || code === "EPERM") {
+      return {
+        ok: false,
+        code: "PERMISSION_DENIED",
+        error: `Permission denied for directory: ${resolved}`
+      };
+    }
+    return {
+      ok: false,
+      code: "INVALID_CWD",
+      error: err instanceof Error ? err.message : `Cannot access directory: ${resolved}`
+    };
+  }
+  const meta2 = detectProjectMetadata(resolved);
+  const baseName = import_node_path10.default.basename(resolved) || resolved;
+  return {
+    ok: true,
+    resolvedPath: resolved,
+    name: baseName,
+    isProject: meta2.isProject,
+    projectTag: meta2.projectTag,
+    gitBranch: meta2.gitBranch
+  };
+}
+function resolveValidatedSessionCwd(rawCwd) {
+  if (!rawCwd || !rawCwd.trim()) {
+    return void 0;
+  }
+  const check = validateWorkspacePath(rawCwd);
+  if (!check.ok || !check.resolvedPath) {
+    throw new Error(`INVALID_CWD: ${check.error ?? `Cannot access directory: ${rawCwd}`}`);
+  }
+  return check.resolvedPath;
+}
+function createWorkspaceDirectory(rawParent, rawName) {
+  const name = (rawName ?? "").trim();
+  if (!name || name === "." || name === ".." || /[\\\\/:*?"<>|\0]/.test(name) || /[. ]$/.test(name)) {
+    return { ok: false, code: "INVALID_CWD", error: "Invalid folder name." };
+  }
+  const parent = validateWorkspacePath(rawParent);
+  if (!parent.ok || !parent.resolvedPath) return parent;
+  const target = import_node_path10.default.join(parent.resolvedPath, name);
+  try {
+    import_node_fs8.default.mkdirSync(target);
+  } catch (err) {
+    const code = err?.code;
+    const error2 = code === "EEXIST" ? `Already exists: ${target}` : code === "EACCES" || code === "EPERM" ? `Permission denied: ${target}` : err instanceof Error ? err.message : `Cannot create folder: ${target}`;
+    return { ok: false, code: code === "EACCES" || code === "EPERM" ? "PERMISSION_DENIED" : "INVALID_CWD", error: error2 };
+  }
+  return validateWorkspacePath(target);
+}
+function extensionOf(name) {
+  const i = name.lastIndexOf(".");
+  return i > 0 ? name.slice(i + 1).toLowerCase() : "";
+}
+function listWorkspaceDirectory(rawPath, includeFiles = false, offset = 0, sortKey = "name", sortDir = "asc") {
+  const isWin = process.platform === "win32";
+  const hostInfo = getHostInfo();
+  const targetPath = expandAndResolvePath(rawPath || hostInfo.homeDir);
+  const check = validateWorkspacePath(targetPath);
+  if (!check.ok || !check.resolvedPath) {
+    return {
+      ok: false,
+      path: targetPath,
+      parentPath: null,
+      drives: hostInfo.drives,
+      homeDir: hostInfo.homeDir,
+      pathSep: hostInfo.pathSep,
+      entries: [],
+      error: check.error ?? "Directory not accessible."
+    };
+  }
+  const resolved = check.resolvedPath;
+  const dirname = import_node_path10.default.dirname(resolved);
+  const parentPath = dirname !== resolved ? dirname : null;
+  let dirents;
+  try {
+    dirents = import_node_fs8.default.readdirSync(resolved, { withFileTypes: true });
+  } catch (err) {
+    return {
+      ok: false,
+      path: resolved,
+      parentPath,
+      drives: hostInfo.drives,
+      homeDir: hostInfo.homeDir,
+      pathSep: hostInfo.pathSep,
+      entries: [],
+      error: err instanceof Error ? err.message : `Failed to list directory: ${resolved}`
+    };
+  }
+  const entries = [];
+  for (const dirent of dirents) {
+    if (!includeFiles && entries.length >= MAX_LIST_ENTRIES) break;
+    const name = dirent.name;
+    if (!name || name.startsWith(".") || IGNORED_DIR_NAMES.has(name)) continue;
+    const fullPath = import_node_path10.default.join(resolved, name);
+    const symbolicLink = dirent.isSymbolicLink();
+    let stats = dirent;
+    if (symbolicLink) {
+      try {
+        stats = import_node_fs8.default.statSync(fullPath);
+      } catch {
+        continue;
+      }
+    }
+    const isDir = stats.isDirectory();
+    if (!isDir && (!includeFiles || !stats.isFile())) continue;
+    if (includeFiles) {
+      const isApplication = isDir && process.platform === "darwin" && /\.app$/i.test(name);
+      const kind = isApplication ? "application" : isDir ? "directory" : "file";
+      let size;
+      let mtimeMs;
+      try {
+        const st = stats instanceof import_node_fs8.default.Stats ? stats : import_node_fs8.default.statSync(fullPath);
+        mtimeMs = st.mtimeMs;
+        if (!isDir) size = st.size;
+      } catch {
+      }
+      entries.push({ name, path: fullPath, kind, symbolicLink: symbolicLink || void 0, size, mtimeMs });
+    } else {
+      entries.push({ name, path: fullPath, ...detectProjectMetadata(fullPath) });
+    }
+  }
+  if (includeFiles) {
+    const dir = sortDir === "desc" ? -1 : 1;
+    const byName = (a, b) => FILE_NAME_ORDER.compare(a.name, b.name);
+    entries.sort((a, b) => {
+      const folders = Number(b.kind === "directory") - Number(a.kind === "directory");
+      if (folders) return folders;
+      const bothDirs = a.kind === "directory";
+      let diff = 0;
+      if (sortKey === "modified") diff = (a.mtimeMs ?? 0) - (b.mtimeMs ?? 0);
+      else if (sortKey === "size" && !bothDirs) diff = (a.size ?? 0) - (b.size ?? 0);
+      else if (sortKey === "type" && !bothDirs) diff = extensionOf(a.name).localeCompare(extensionOf(b.name));
+      return diff ? diff * dir : byName(a, b) * (sortKey === "name" ? dir : 1);
+    });
+  } else {
+    entries.sort(
+      (a, b) => Number(Boolean(b.isProject)) - Number(Boolean(a.isProject)) || a.name.localeCompare(b.name, void 0, { sensitivity: "base" })
+    );
+  }
+  const visibleEntries = entries.slice(offset, offset + MAX_LIST_ENTRIES);
+  if (includeFiles) {
+    for (const entry of visibleEntries) {
+      if (entry.kind === "directory") Object.assign(entry, detectProjectMetadata(entry.path));
+    }
+  }
+  return {
+    ok: true,
+    path: resolved,
+    parentPath,
+    drives: isWin ? hostInfo.drives : void 0,
+    homeDir: hostInfo.homeDir,
+    pathSep: hostInfo.pathSep,
+    entries: visibleEntries,
+    truncated: entries.length > offset + visibleEntries.length || void 0
+  };
+}
+function isWithinWorkspace(root, candidate) {
+  const relative = import_node_path10.default.relative(root, candidate);
+  return relative !== ".." && !relative.startsWith(`..${import_node_path10.default.sep}`) && !import_node_path10.default.isAbsolute(relative);
+}
+async function previewWorkspace(request) {
+  try {
+    if (!request || request.action !== "list" && request.action !== "read" && request.action !== "open-folder") {
+      throw new Error("Invalid workspace preview request.");
+    }
+    const input = request.path;
+    if (input !== void 0 && (typeof input !== "string" || !input || input.includes("\0"))) {
+      throw new Error("Invalid workspace path.");
+    }
+    if (request.action !== "list" && !input) throw new Error("Choose a path.");
+    if (process.platform === "win32" && [input, request.root].some(
+      (value) => typeof value === "string" && (/^[\\/]{2}[?.][\\/]/.test(value) || /:/.test(value.replace(/^[a-z]:[\\/]/i, "")))
+    )) {
+      throw new Error("Invalid workspace path.");
+    }
+    const rootPath = request.root ? expandAndResolvePath(request.root) : input && import_node_path10.default.isAbsolute(input) ? request.action === "read" ? import_node_path10.default.dirname(input) : input : import_node_os9.default.homedir();
+    const root = await import_node_fs8.default.promises.realpath(rootPath);
+    const requestedPath = import_node_path10.default.resolve(rootPath, input ?? rootPath);
+    if (!isWithinWorkspace(rootPath, requestedPath) && !isWithinWorkspace(root, requestedPath)) {
+      throw new Error("The path is outside this workspace.");
+    }
+    const resolved = await import_node_fs8.default.promises.realpath(requestedPath);
+    if (!isWithinWorkspace(root, resolved)) throw new Error("The path is outside this workspace.");
+    if (request.action === "open-folder") {
+      const stat = await import_node_fs8.default.promises.stat(resolved);
+      if (!stat.isDirectory()) throw new Error("Choose a directory to open.");
+      const command = process.platform === "win32" ? "explorer.exe" : process.platform === "darwin" ? "open" : "xdg-open";
+      await new Promise((resolve, reject) => {
+        const child = (0, import_node_child_process6.spawn)(command, [resolved], { detached: true, stdio: "ignore" });
+        child.once("error", reject);
+        child.once("spawn", () => {
+          child.unref();
+          resolve();
+        });
+      });
+      return { ok: true, action: "open-folder", path: resolved };
+    }
+    if (request.action === "list") {
+      const offset = typeof request.offset === "number" && Number.isSafeInteger(request.offset) && request.offset > 0 ? request.offset : 0;
+      const listed = listWorkspaceDirectory(resolved, true, offset);
+      if (!listed.ok) return { ok: false, error: listed.error ?? "Directory not accessible." };
+      return {
+        ok: true,
+        action: "list",
+        root,
+        path: resolved,
+        parentPath: resolved === root ? null : import_node_path10.default.dirname(resolved),
+        entries: listed.entries,
+        drives: listed.drives,
+        volumes: !input && !request.root ? await listUnixVolumes() : void 0,
+        nextOffset: listed.truncated ? offset + listed.entries.length : void 0
+      };
+    }
+    const limit = typeof request.maxBytes === "number" && Number.isSafeInteger(request.maxBytes) && request.maxBytes > 0 ? Math.min(request.maxBytes, MAX_PREVIEW_BYTES) : MAX_PREVIEW_BYTES;
+    const chunkOffset = request.convertToPdf ? void 0 : typeof request.offset === "number" && Number.isSafeInteger(request.offset) && request.offset >= 0 ? request.offset : void 0;
+    const checkSize = (bytes) => {
+      if (chunkOffset !== void 0) {
+        if (bytes > MAX_CHUNKED_FILE_BYTES) throw new Error("File exceeds the " + MAX_CHUNKED_FILE_BYTES / 1024 / 1024 + " MB reader limit.");
+        return;
+      }
+      if (bytes > limit) throw new Error("File exceeds the " + limit / 1024 / 1024 + " MB preview limit.");
+    };
+    const before = await import_node_fs8.default.promises.stat(resolved);
+    if (!before.isFile()) throw new Error("Choose a regular file to preview.");
+    checkSize(before.size);
+    const file = await import_node_fs8.default.promises.open(resolved, import_node_fs8.default.constants.O_RDONLY | import_node_fs8.default.constants.O_NONBLOCK);
+    try {
+      const stats = await file.stat();
+      if (!stats.isFile() || stats.dev !== before.dev || stats.ino !== before.ino) {
+        throw new Error("The file changed while opening it. Try again.");
+      }
+      checkSize(stats.size);
+      const start = Math.min(chunkOffset ?? 0, stats.size);
+      const end = chunkOffset === void 0 ? stats.size : Math.min(stats.size, start + limit);
+      const bytes = Buffer.alloc(end - start);
+      let offset = 0;
+      while (offset < bytes.length) {
+        const { bytesRead } = await file.read(bytes, offset, bytes.length - offset, start + offset);
+        if (!bytesRead) break;
+        offset += bytesRead;
+      }
+      const content = bytes.subarray(0, offset);
+      const preview = request.convertToPdf ? await officePreviewPdf(import_node_path10.default.basename(requestedPath), content) : content;
+      return {
+        ok: true,
+        action: "read",
+        root,
+        path: resolved,
+        parentPath: import_node_path10.default.dirname(resolved),
+        name: import_node_path10.default.basename(requestedPath),
+        size: preview.length,
+        base64: preview.toString("base64"),
+        totalSize: chunkOffset === void 0 ? void 0 : stats.size
+      };
+    } finally {
+      await file.close();
+    }
+  } catch (error2) {
+    return { ok: false, error: error2 instanceof Error ? error2.message : String(error2) };
+  }
+}
+
+// packages/gateway/src/mcp-server.ts
+var ALL_TOOL_DEFINITIONS = [...BROWSER_TOOL_DEFINITIONS, ...GATEWAY_TOOL_DEFINITIONS];
+var VALID_BROWSER_TOOLS = new Set(BROWSER_TOOL_DEFINITIONS.map((t) => t.name));
+var VALID_GATEWAY_TOOLS = new Set(GATEWAY_TOOL_DEFINITIONS.map((t) => t.name));
 var BuiltinMcpServer = class {
-  constructor(bridge, token, touchActivity) {
+  constructor(bridge, token, touchActivity, onArtifactReady) {
     this.bridge = bridge;
     this.token = token;
     this.touchActivity = touchActivity;
+    this.onArtifactReady = onArtifactReady;
   }
   bridge;
   token;
   touchActivity;
+  onArtifactReady;
   async handleHttpRequest(req, res) {
     this.touchActivity();
     if (!this.isAuthorized(req)) {
@@ -18347,7 +19649,7 @@ var BuiltinMcpServer = class {
         protocolVersion: "2025-03-26",
         transport: "streamable-http",
         browserBridgeReady: this.bridge.isReady(),
-        tools: BROWSER_TOOL_DEFINITIONS
+        tools: ALL_TOOL_DEFINITIONS
       });
       return;
     }
@@ -18428,7 +19730,7 @@ var BuiltinMcpServer = class {
             jsonrpc: "2.0",
             id,
             result: {
-              tools: BROWSER_TOOL_DEFINITIONS
+              tools: ALL_TOOL_DEFINITIONS
             }
           });
           return;
@@ -18436,11 +19738,24 @@ var BuiltinMcpServer = class {
         case "tools/call": {
           const name = rpc.params?.name;
           const args = rpc.params?.arguments ?? {};
-          if (typeof name !== "string" || !VALID_TOOLS.has(name)) {
+          if (typeof name !== "string" || !VALID_BROWSER_TOOLS.has(name) && !VALID_GATEWAY_TOOLS.has(name)) {
             this.writeJson(res, 200, {
               jsonrpc: "2.0",
               id,
-              error: { code: -32602, message: `Unknown browser tool: ${String(name)}` }
+              error: { code: -32602, message: `Unknown tool: ${String(name)}` }
+            });
+            return;
+          }
+          if (VALID_GATEWAY_TOOLS.has(name)) {
+            log("info", "mcp", `Invoking gateway artifact tool ${name}`);
+            const data2 = await this.executeGatewayTool(name, args);
+            this.writeJson(res, 200, {
+              jsonrpc: "2.0",
+              id,
+              result: {
+                content: [{ type: "text", text: JSON.stringify(data2, null, 2) }],
+                isError: false
+              }
             });
             return;
           }
@@ -18476,6 +19791,98 @@ var BuiltinMcpServer = class {
           isError: true
         }
       });
+    }
+  }
+  async executeGatewayTool(tool, args) {
+    const resolveTargetFile = (rawFilePath, rawRoot) => {
+      if (typeof rawFilePath !== "string" || !rawFilePath.trim()) {
+        throw new Error("filePath is required.");
+      }
+      const rootStr = typeof rawRoot === "string" && rawRoot.trim() ? expandAndResolvePath(rawRoot) : void 0;
+      const resolvedFile = import_node_path11.default.isAbsolute(rawFilePath) ? expandAndResolvePath(rawFilePath) : import_node_path11.default.resolve(rootStr ?? process.cwd(), rawFilePath.trim());
+      return { resolvedFile, resolvedRoot: rootStr ?? import_node_path11.default.dirname(resolvedFile) };
+    };
+    switch (tool) {
+      case "reader_open_artifact": {
+        const { resolvedFile, resolvedRoot } = resolveTargetFile(args.filePath, args.root);
+        if (!import_node_fs9.default.existsSync(resolvedFile)) {
+          throw new Error(`Artifact file does not exist: ${resolvedFile}`);
+        }
+        const format = detectArtifactFormat(resolvedFile) ?? "canvas";
+        const event = {
+          event: "artifact_ready",
+          filePath: resolvedFile,
+          root: resolvedRoot,
+          format,
+          autoExpand: args.autoExpand !== false,
+          title: typeof args.title === "string" ? args.title : import_node_path11.default.basename(resolvedFile),
+          timestamp: Date.now()
+        };
+        this.onArtifactReady?.(event);
+        return { ok: true, emitted: true, artifact: event };
+      }
+      case "diagram_generate_excalidraw": {
+        const mermaid = typeof args.mermaid === "string" ? args.mermaid : "";
+        if (!mermaid.trim()) throw new Error("mermaid source is required.");
+        const { resolvedFile, resolvedRoot } = resolveTargetFile(args.filePath, args.root);
+        const finalPath = resolvedFile.toLowerCase().endsWith(".excalidraw") ? resolvedFile : `${resolvedFile}.excalidraw`;
+        const doc = mermaidToExcalidraw(mermaid);
+        await import_node_fs9.default.promises.mkdir(import_node_path11.default.dirname(finalPath), { recursive: true });
+        await import_node_fs9.default.promises.writeFile(finalPath, JSON.stringify(doc, null, 2), "utf8");
+        const autoOpen = args.autoOpen !== false;
+        if (autoOpen) {
+          this.onArtifactReady?.({
+            event: "artifact_ready",
+            filePath: finalPath,
+            root: resolvedRoot,
+            format: "excalidraw",
+            autoExpand: true,
+            title: import_node_path11.default.basename(finalPath),
+            timestamp: Date.now()
+          });
+        }
+        return {
+          ok: true,
+          filePath: finalPath,
+          elementCount: doc.elements.length,
+          autoOpened: autoOpen
+        };
+      }
+      case "diagram_generate_drawio": {
+        const { resolvedFile, resolvedRoot } = resolveTargetFile(args.filePath, args.root);
+        const finalPath = /\.(?:drawio|dio|drawio\.xml)$/i.test(resolvedFile) ? resolvedFile : `${resolvedFile}.drawio`;
+        const input = {
+          title: typeof args.title === "string" ? args.title : import_node_path11.default.basename(finalPath, import_node_path11.default.extname(finalPath)),
+          direction: args.direction === "TB" ? "TB" : "LR",
+          root: args.tree && typeof args.tree === "object" ? args.tree : void 0,
+          nodes: Array.isArray(args.nodes) ? args.nodes : void 0,
+          edges: Array.isArray(args.edges) ? args.edges : void 0
+        };
+        if (!input.root && (!input.nodes || input.nodes.length === 0)) {
+          throw new Error("Either tree (hierarchical root node) or nodes (flat graph array) is required.");
+        }
+        const xml = jsonTreeToDrawio(input);
+        await import_node_fs9.default.promises.mkdir(import_node_path11.default.dirname(finalPath), { recursive: true });
+        await import_node_fs9.default.promises.writeFile(finalPath, xml, "utf8");
+        const autoOpen = args.autoOpen !== false;
+        if (autoOpen) {
+          this.onArtifactReady?.({
+            event: "artifact_ready",
+            filePath: finalPath,
+            root: resolvedRoot,
+            format: "drawio",
+            autoExpand: true,
+            title: input.title,
+            timestamp: Date.now()
+          });
+        }
+        return {
+          ok: true,
+          filePath: finalPath,
+          bytes: Buffer.byteLength(xml, "utf8"),
+          autoOpened: autoOpen
+        };
+      }
     }
   }
   isAuthorized(req) {
@@ -19039,12 +20446,12 @@ var RemoteForwardManager = class {
 
 // packages/gateway/src/remote-ssh-manager.ts
 var import_node_crypto8 = __toESM(require("node:crypto"), 1);
-var import_node_child_process5 = require("node:child_process");
-var import_node_fs8 = __toESM(require("node:fs"), 1);
+var import_node_child_process7 = require("node:child_process");
+var import_node_fs10 = __toESM(require("node:fs"), 1);
 var import_node_net2 = __toESM(require("node:net"), 1);
-var import_node_os8 = __toESM(require("node:os"), 1);
-var import_node_path9 = __toESM(require("node:path"), 1);
-var import_node_url2 = require("node:url");
+var import_node_os10 = __toESM(require("node:os"), 1);
+var import_node_path12 = __toESM(require("node:path"), 1);
+var import_node_url3 = require("node:url");
 var import_meta2 = {};
 var DEFAULT_REMOTE_SERVER_DIR = "~/.danmo-server";
 var DEFAULT_REMOTE_IDLE_MS = 30 * 60 * 1e3;
@@ -19057,21 +20464,21 @@ function getModuleDir() {
   }
   try {
     if (typeof import_meta2?.url === "string" && import_meta2.url) {
-      return import_node_path9.default.dirname((0, import_node_url2.fileURLToPath)(import_meta2.url));
+      return import_node_path12.default.dirname((0, import_node_url3.fileURLToPath)(import_meta2.url));
     }
   } catch {
   }
-  return process.argv[1] ? import_node_path9.default.dirname(import_node_path9.default.resolve(process.argv[1])) : process.cwd();
+  return process.argv[1] ? import_node_path12.default.dirname(import_node_path12.default.resolve(process.argv[1])) : process.cwd();
 }
 function resolveRemoteBundlePath() {
   const dir = getModuleDir();
   const candidates = [
-    import_node_path9.default.resolve(dir, "remote-gateway.cjs"),
-    import_node_path9.default.resolve(dir, "../dist/remote-gateway.cjs"),
-    import_node_path9.default.resolve(dir, "../../dist/remote-gateway.cjs")
+    import_node_path12.default.resolve(dir, "remote-gateway.cjs"),
+    import_node_path12.default.resolve(dir, "../dist/remote-gateway.cjs"),
+    import_node_path12.default.resolve(dir, "../../dist/remote-gateway.cjs")
   ];
   for (const candidate of candidates) {
-    if (import_node_fs8.default.existsSync(candidate)) {
+    if (import_node_fs10.default.existsSync(candidate)) {
       return candidate;
     }
   }
@@ -19162,22 +20569,22 @@ function classifySshFailure(stderr, spawnErr) {
   return "unknown";
 }
 function createAskPassHelper() {
-  const dir = import_node_fs8.default.mkdtempSync(import_node_path9.default.join(import_node_os8.default.tmpdir(), "danmo-askpass-"));
+  const dir = import_node_fs10.default.mkdtempSync(import_node_path12.default.join(import_node_os10.default.tmpdir(), "danmo-askpass-"));
   const nodeExe = process.execPath;
   const isWin = process.platform === "win32";
-  const scriptPath = import_node_path9.default.join(dir, isWin ? "askpass.cmd" : "askpass.sh");
+  const scriptPath = import_node_path12.default.join(dir, isWin ? "askpass.cmd" : "askpass.sh");
   if (isWin) {
     const escapedNode = nodeExe.replaceAll("%", "%%");
     const content = `@echo off\r
 "${escapedNode}" -e "process.stdout.write((process.env.DANMO_SSH_PASS || '') + '\\n')"\r
 `;
-    import_node_fs8.default.writeFileSync(scriptPath, content, { encoding: "ascii" });
+    import_node_fs10.default.writeFileSync(scriptPath, content, { encoding: "ascii" });
   } else {
     const content = `#!/bin/sh
 exec ${shellSingleQuote(nodeExe)} -e "process.stdout.write((process.env.DANMO_SSH_PASS || '') + '\\n')"
 `;
-    import_node_fs8.default.writeFileSync(scriptPath, content, { encoding: "utf8", mode: 448 });
-    import_node_fs8.default.chmodSync(scriptPath, 448);
+    import_node_fs10.default.writeFileSync(scriptPath, content, { encoding: "utf8", mode: 448 });
+    import_node_fs10.default.chmodSync(scriptPath, 448);
   }
   let cleaned = false;
   return {
@@ -19186,7 +20593,7 @@ exec ${shellSingleQuote(nodeExe)} -e "process.stdout.write((process.env.DANMO_SS
       if (cleaned) return;
       cleaned = true;
       try {
-        import_node_fs8.default.rmSync(dir, { recursive: true, force: true });
+        import_node_fs10.default.rmSync(dir, { recursive: true, force: true });
       } catch {
       }
     }
@@ -19425,11 +20832,11 @@ main();
 `;
 }
 function listSshConfigHosts() {
-  const configPath = import_node_path9.default.join(import_node_os8.default.homedir(), ".ssh", "config");
-  if (!import_node_fs8.default.existsSync(configPath)) return [];
+  const configPath = import_node_path12.default.join(import_node_os10.default.homedir(), ".ssh", "config");
+  if (!import_node_fs10.default.existsSync(configPath)) return [];
   let raw = "";
   try {
-    raw = import_node_fs8.default.readFileSync(configPath, "utf8");
+    raw = import_node_fs10.default.readFileSync(configPath, "utf8");
   } catch {
     return [];
   }
@@ -19599,7 +21006,7 @@ fi
         env.DISPLAY = "danmo:0";
         env.DANMO_SSH_PASS = opts.password;
       }
-      const child = (0, import_node_child_process5.spawn)(this.sshBinary, args, {
+      const child = (0, import_node_child_process7.spawn)(this.sshBinary, args, {
         stdio: ["pipe", "pipe", "pipe"],
         env,
         windowsHide: true
@@ -19675,7 +21082,7 @@ fi
         stages
       };
     }
-    const bundleBuffer = import_node_fs8.default.readFileSync(bundleFilePath);
+    const bundleBuffer = import_node_fs10.default.readFileSync(bundleFilePath);
     const bundleHash = import_node_crypto8.default.createHash("sha256").update(bundleBuffer).digest("hex").slice(0, 16);
     const existingTunnel = this.tunnels.get(request.targetId);
     if (!request.forceRedeploy && existingTunnel && existingTunnel.sshTarget === normalized.sshTarget && existingTunnel.sshPort === normalized.sshPort && existingTunnel.bundleHash === bundleHash && !existingTunnel.child.killed && existingTunnel.child.exitCode === null && (!request.remotePort || existingTunnel.remotePort === request.remotePort)) {
@@ -19898,7 +21305,7 @@ fi
       tunnelEnv.DISPLAY = "danmo:0";
       tunnelEnv.DANMO_SSH_PASS = password;
     }
-    const tunnelChild = (0, import_node_child_process5.spawn)(this.sshBinary, tunnelArgs, {
+    const tunnelChild = (0, import_node_child_process7.spawn)(this.sshBinary, tunnelArgs, {
       stdio: ["ignore", "ignore", "pipe"],
       env: tunnelEnv,
       windowsHide: true
@@ -20013,463 +21420,6 @@ fi
   }
 };
 
-// packages/gateway/src/workspace-fs.ts
-var import_node_fs9 = __toESM(require("node:fs"), 1);
-var import_node_os10 = __toESM(require("node:os"), 1);
-var import_node_path11 = __toESM(require("node:path"), 1);
-
-// packages/gateway/src/office-preview.ts
-var import_promises2 = __toESM(require("node:fs/promises"), 1);
-var import_node_os9 = __toESM(require("node:os"), 1);
-var import_node_path10 = __toESM(require("node:path"), 1);
-var import_node_child_process6 = require("node:child_process");
-var import_node_url3 = require("node:url");
-var import_node_util2 = require("node:util");
-var execFileAsync2 = (0, import_node_util2.promisify)(import_node_child_process6.execFile);
-var extensions = /* @__PURE__ */ new Set(["doc", "docx", "ppt", "pptx", "xls", "xlsx", "odt", "odp", "ods"]);
-async function officePreviewPdf(name, bytes) {
-  const ext = import_node_path10.default.extname(name).slice(1).toLowerCase();
-  if (!extensions.has(ext)) throw new Error("Unsupported Office document format.");
-  const temp = await import_promises2.default.mkdtemp(import_node_path10.default.join(import_node_os9.default.tmpdir(), "danmo-office-"));
-  try {
-    const profile = import_node_path10.default.join(temp, "profile");
-    const user = import_node_path10.default.join(profile, "user");
-    await import_promises2.default.mkdir(user, { recursive: true });
-    await import_promises2.default.writeFile(import_node_path10.default.join(user, "registrymodifications.xcu"), `<?xml version="1.0" encoding="UTF-8"?><oor:items xmlns:oor="http://openoffice.org/2001/registry"><item oor:path="/org.openoffice.Office.Common/Security/Scripting"><prop oor:name="MacroSecurityLevel" oor:op="fuse"><value>3</value></prop></item><item oor:path="/org.openoffice.Office.Common/Misc"><prop oor:name="UpdateLinks" oor:op="fuse"><value>0</value></prop></item></oor:items>`);
-    const input = import_node_path10.default.join(temp, "document." + ext);
-    await import_promises2.default.writeFile(input, bytes);
-    const candidates = process.platform === "win32" ? [import_node_path10.default.join(process.env.ProgramFiles || "C:\\Program Files", "LibreOffice", "program", "soffice.com"), "soffice"] : process.platform === "darwin" ? ["/Applications/LibreOffice.app/Contents/MacOS/soffice", "soffice"] : ["soffice"];
-    let launched = false;
-    for (const candidate of candidates) {
-      try {
-        await execFileAsync2(candidate, ["-env:UserInstallation=" + (0, import_node_url3.pathToFileURL)(profile).href, "--headless", "--convert-to", "pdf", "--outdir", temp, input], { timeout: 3e4, windowsHide: true, maxBuffer: 1024 * 1024 });
-        launched = true;
-        break;
-      } catch (error2) {
-        if (error2.code === "ENOENT") continue;
-        throw new Error("Office preview conversion failed or timed out. Download the file to open it.");
-      }
-    }
-    if (!launched) throw new Error("Office preview requires LibreOffice on the gateway machine. Install LibreOffice or download the file to open it.");
-    const output = import_node_path10.default.join(temp, "document.pdf");
-    const stat = await import_promises2.default.stat(output);
-    if (stat.size > 16 * 1024 * 1024) throw new Error("Converted PDF exceeds the 16 MB preview limit.");
-    return await import_promises2.default.readFile(output);
-  } finally {
-    await import_promises2.default.rm(temp, { recursive: true, force: true });
-  }
-}
-
-// packages/gateway/src/workspace-fs.ts
-var import_node_child_process7 = require("node:child_process");
-var IGNORED_DIR_NAMES = /* @__PURE__ */ new Set([
-  "node_modules",
-  "$RECYCLE.BIN",
-  "System Volume Information",
-  "__pycache__"
-]);
-var MAX_LIST_ENTRIES = 200;
-var MAX_PREVIEW_BYTES = 8 * 1024 * 1024;
-var MAX_CHUNKED_FILE_BYTES = 512 * 1024 * 1024;
-var FILE_NAME_ORDER = new Intl.Collator(void 0, { numeric: true, sensitivity: "base" });
-var cachedDrives = null;
-function listWindowsDrives() {
-  if (process.platform !== "win32") return [];
-  const now = Date.now();
-  if (cachedDrives && now - cachedDrives.at < 3e4) {
-    return cachedDrives.drives;
-  }
-  const drives = [];
-  for (let code = 65; code <= 90; code += 1) {
-    const drive = `${String.fromCharCode(code)}:\\`;
-    try {
-      if (import_node_fs9.default.existsSync(drive)) {
-        drives.push(drive);
-      }
-    } catch {
-    }
-  }
-  cachedDrives = { at: now, drives };
-  return drives;
-}
-function getHostInfo() {
-  const isWin = process.platform === "win32";
-  return {
-    hostname: import_node_os10.default.hostname(),
-    platform: process.platform,
-    pathSep: isWin ? "\\" : "/",
-    homeDir: import_node_os10.default.homedir(),
-    defaultCwd: import_node_os10.default.homedir(),
-    drives: isWin ? listWindowsDrives() : void 0
-  };
-}
-function expandAndResolvePath(rawPath) {
-  const trimmed = import_node_path11.default.isAbsolute(rawPath) ? rawPath : rawPath.trim();
-  if (!trimmed) {
-    return import_node_os10.default.homedir();
-  }
-  let expanded = trimmed;
-  if (expanded === "~") {
-    expanded = import_node_os10.default.homedir();
-  } else if (expanded.startsWith("~/") || process.platform === "win32" && expanded.startsWith("~\\")) {
-    expanded = import_node_path11.default.join(import_node_os10.default.homedir(), expanded.slice(2));
-  }
-  if (process.platform === "win32" && /^[a-zA-Z]:$/.test(expanded)) {
-    expanded = `${expanded}\\`;
-  }
-  return import_node_path11.default.resolve(expanded);
-}
-function readGitBranchFast(dirPath) {
-  try {
-    const dotGit = import_node_path11.default.join(dirPath, ".git");
-    const stat = import_node_fs9.default.statSync(dotGit);
-    let headPath = null;
-    if (stat.isDirectory()) {
-      headPath = import_node_path11.default.join(dotGit, "HEAD");
-    } else if (stat.isFile()) {
-      const pointer = import_node_fs9.default.readFileSync(dotGit, "utf8").trim();
-      const match = /^gitdir:\s*(.+)$/i.exec(pointer);
-      if (match?.[1]) {
-        headPath = import_node_path11.default.resolve(dirPath, match[1].trim(), "HEAD");
-      }
-    }
-    if (!headPath || !import_node_fs9.default.existsSync(headPath)) return void 0;
-    const head = import_node_fs9.default.readFileSync(headPath, "utf8").trim();
-    const refMatch = /^ref:\s*refs\/heads\/(.+)$/.exec(head);
-    if (refMatch?.[1]) return refMatch[1].trim();
-    if (/^[0-9a-f]{7,40}$/i.test(head)) return head.slice(0, 7);
-    return void 0;
-  } catch {
-    return void 0;
-  }
-}
-function detectProjectMetadata(dirPath) {
-  const tags = [];
-  let gitBranch;
-  try {
-    if (import_node_fs9.default.existsSync(import_node_path11.default.join(dirPath, ".git"))) {
-      tags.push("git");
-      gitBranch = readGitBranchFast(dirPath);
-    }
-    if (import_node_fs9.default.existsSync(import_node_path11.default.join(dirPath, "pnpm-workspace.yaml")) || import_node_fs9.default.existsSync(import_node_path11.default.join(dirPath, "pnpm-lock.yaml"))) {
-      tags.push("pnpm");
-    } else if (import_node_fs9.default.existsSync(import_node_path11.default.join(dirPath, "package.json"))) {
-      tags.push("node");
-    } else if (import_node_fs9.default.existsSync(import_node_path11.default.join(dirPath, "pyproject.toml")) || import_node_fs9.default.existsSync(import_node_path11.default.join(dirPath, "requirements.txt"))) {
-      tags.push("py");
-    } else if (import_node_fs9.default.existsSync(import_node_path11.default.join(dirPath, "Cargo.toml"))) {
-      tags.push("rust");
-    } else if (import_node_fs9.default.existsSync(import_node_path11.default.join(dirPath, "go.mod"))) {
-      tags.push("go");
-    }
-  } catch {
-  }
-  return {
-    isProject: tags.length > 0,
-    projectTag: tags.length > 0 ? tags.slice(0, 2).join(" \xB7 ") : void 0,
-    gitBranch
-  };
-}
-function validateWorkspacePath(rawPath) {
-  const trimmed = rawPath.trim();
-  if (!trimmed) {
-    return {
-      ok: false,
-      code: "INVALID_CWD",
-      error: "Workspace path is empty."
-    };
-  }
-  let resolved;
-  try {
-    resolved = expandAndResolvePath(rawPath);
-  } catch (err) {
-    return {
-      ok: false,
-      code: "INVALID_CWD",
-      error: err instanceof Error ? err.message : "Invalid workspace path."
-    };
-  }
-  try {
-    const stat = import_node_fs9.default.statSync(resolved);
-    if (!stat.isDirectory()) {
-      return {
-        ok: false,
-        code: "NOT_DIRECTORY",
-        error: `Path is not a directory: ${resolved}`
-      };
-    }
-    import_node_fs9.default.accessSync(resolved, import_node_fs9.default.constants.R_OK);
-  } catch (err) {
-    const code = err?.code;
-    if (code === "ENOENT" || code === "ENOTDIR") {
-      return {
-        ok: false,
-        code: "NOT_FOUND",
-        error: `Directory does not exist: ${resolved}`
-      };
-    }
-    if (code === "EACCES" || code === "EPERM") {
-      return {
-        ok: false,
-        code: "PERMISSION_DENIED",
-        error: `Permission denied for directory: ${resolved}`
-      };
-    }
-    return {
-      ok: false,
-      code: "INVALID_CWD",
-      error: err instanceof Error ? err.message : `Cannot access directory: ${resolved}`
-    };
-  }
-  const meta2 = detectProjectMetadata(resolved);
-  const baseName = import_node_path11.default.basename(resolved) || resolved;
-  return {
-    ok: true,
-    resolvedPath: resolved,
-    name: baseName,
-    isProject: meta2.isProject,
-    projectTag: meta2.projectTag,
-    gitBranch: meta2.gitBranch
-  };
-}
-function resolveValidatedSessionCwd(rawCwd) {
-  if (!rawCwd || !rawCwd.trim()) {
-    return void 0;
-  }
-  const check = validateWorkspacePath(rawCwd);
-  if (!check.ok || !check.resolvedPath) {
-    throw new Error(`INVALID_CWD: ${check.error ?? `Cannot access directory: ${rawCwd}`}`);
-  }
-  return check.resolvedPath;
-}
-function createWorkspaceDirectory(rawParent, rawName) {
-  const name = (rawName ?? "").trim();
-  if (!name || name === "." || name === ".." || /[\\\\/:*?"<>|\0]/.test(name) || /[. ]$/.test(name)) {
-    return { ok: false, code: "INVALID_CWD", error: "Invalid folder name." };
-  }
-  const parent = validateWorkspacePath(rawParent);
-  if (!parent.ok || !parent.resolvedPath) return parent;
-  const target = import_node_path11.default.join(parent.resolvedPath, name);
-  try {
-    import_node_fs9.default.mkdirSync(target);
-  } catch (err) {
-    const code = err?.code;
-    const error2 = code === "EEXIST" ? `Already exists: ${target}` : code === "EACCES" || code === "EPERM" ? `Permission denied: ${target}` : err instanceof Error ? err.message : `Cannot create folder: ${target}`;
-    return { ok: false, code: code === "EACCES" || code === "EPERM" ? "PERMISSION_DENIED" : "INVALID_CWD", error: error2 };
-  }
-  return validateWorkspacePath(target);
-}
-function extensionOf(name) {
-  const i = name.lastIndexOf(".");
-  return i > 0 ? name.slice(i + 1).toLowerCase() : "";
-}
-function listWorkspaceDirectory(rawPath, includeFiles = false, offset = 0, sortKey = "name", sortDir = "asc") {
-  const isWin = process.platform === "win32";
-  const hostInfo = getHostInfo();
-  const targetPath = expandAndResolvePath(rawPath || hostInfo.homeDir);
-  const check = validateWorkspacePath(targetPath);
-  if (!check.ok || !check.resolvedPath) {
-    return {
-      ok: false,
-      path: targetPath,
-      parentPath: null,
-      drives: hostInfo.drives,
-      homeDir: hostInfo.homeDir,
-      pathSep: hostInfo.pathSep,
-      entries: [],
-      error: check.error ?? "Directory not accessible."
-    };
-  }
-  const resolved = check.resolvedPath;
-  const dirname = import_node_path11.default.dirname(resolved);
-  const parentPath = dirname !== resolved ? dirname : null;
-  let dirents;
-  try {
-    dirents = import_node_fs9.default.readdirSync(resolved, { withFileTypes: true });
-  } catch (err) {
-    return {
-      ok: false,
-      path: resolved,
-      parentPath,
-      drives: hostInfo.drives,
-      homeDir: hostInfo.homeDir,
-      pathSep: hostInfo.pathSep,
-      entries: [],
-      error: err instanceof Error ? err.message : `Failed to list directory: ${resolved}`
-    };
-  }
-  const entries = [];
-  for (const dirent of dirents) {
-    if (!includeFiles && entries.length >= MAX_LIST_ENTRIES) break;
-    const name = dirent.name;
-    if (!name || name.startsWith(".") || IGNORED_DIR_NAMES.has(name)) continue;
-    const fullPath = import_node_path11.default.join(resolved, name);
-    const symbolicLink = dirent.isSymbolicLink();
-    let stats = dirent;
-    if (symbolicLink) {
-      try {
-        stats = import_node_fs9.default.statSync(fullPath);
-      } catch {
-        continue;
-      }
-    }
-    const isDir = stats.isDirectory();
-    if (!isDir && (!includeFiles || !stats.isFile())) continue;
-    if (includeFiles) {
-      const isApplication = isDir && process.platform === "darwin" && /\.app$/i.test(name);
-      const kind = isApplication ? "application" : isDir ? "directory" : "file";
-      let size;
-      let mtimeMs;
-      try {
-        const st = stats instanceof import_node_fs9.default.Stats ? stats : import_node_fs9.default.statSync(fullPath);
-        mtimeMs = st.mtimeMs;
-        if (!isDir) size = st.size;
-      } catch {
-      }
-      entries.push({ name, path: fullPath, kind, symbolicLink: symbolicLink || void 0, size, mtimeMs });
-    } else {
-      entries.push({ name, path: fullPath, ...detectProjectMetadata(fullPath) });
-    }
-  }
-  if (includeFiles) {
-    const dir = sortDir === "desc" ? -1 : 1;
-    const byName = (a, b) => FILE_NAME_ORDER.compare(a.name, b.name);
-    entries.sort((a, b) => {
-      const folders = Number(b.kind === "directory") - Number(a.kind === "directory");
-      if (folders) return folders;
-      const bothDirs = a.kind === "directory";
-      let diff = 0;
-      if (sortKey === "modified") diff = (a.mtimeMs ?? 0) - (b.mtimeMs ?? 0);
-      else if (sortKey === "size" && !bothDirs) diff = (a.size ?? 0) - (b.size ?? 0);
-      else if (sortKey === "type" && !bothDirs) diff = extensionOf(a.name).localeCompare(extensionOf(b.name));
-      return diff ? diff * dir : byName(a, b) * (sortKey === "name" ? dir : 1);
-    });
-  } else {
-    entries.sort(
-      (a, b) => Number(Boolean(b.isProject)) - Number(Boolean(a.isProject)) || a.name.localeCompare(b.name, void 0, { sensitivity: "base" })
-    );
-  }
-  const visibleEntries = entries.slice(offset, offset + MAX_LIST_ENTRIES);
-  if (includeFiles) {
-    for (const entry of visibleEntries) {
-      if (entry.kind === "directory") Object.assign(entry, detectProjectMetadata(entry.path));
-    }
-  }
-  return {
-    ok: true,
-    path: resolved,
-    parentPath,
-    drives: isWin ? hostInfo.drives : void 0,
-    homeDir: hostInfo.homeDir,
-    pathSep: hostInfo.pathSep,
-    entries: visibleEntries,
-    truncated: entries.length > offset + visibleEntries.length || void 0
-  };
-}
-function isWithinWorkspace(root, candidate) {
-  const relative = import_node_path11.default.relative(root, candidate);
-  return relative !== ".." && !relative.startsWith(`..${import_node_path11.default.sep}`) && !import_node_path11.default.isAbsolute(relative);
-}
-async function previewWorkspace(request) {
-  try {
-    if (!request || request.action !== "list" && request.action !== "read" && request.action !== "open-folder") {
-      throw new Error("Invalid workspace preview request.");
-    }
-    const input = request.path;
-    if (input !== void 0 && (typeof input !== "string" || !input || input.includes("\0"))) {
-      throw new Error("Invalid workspace path.");
-    }
-    if (request.action !== "list" && !input) throw new Error("Choose a path.");
-    if (process.platform === "win32" && [input, request.root].some(
-      (value) => typeof value === "string" && (/^[\\/]{2}[?.][\\/]/.test(value) || /:/.test(value.replace(/^[a-z]:[\\/]/i, "")))
-    )) {
-      throw new Error("Invalid workspace path.");
-    }
-    const rootPath = request.root ? expandAndResolvePath(request.root) : input && import_node_path11.default.isAbsolute(input) ? request.action === "read" ? import_node_path11.default.dirname(input) : input : import_node_os10.default.homedir();
-    const root = await import_node_fs9.default.promises.realpath(rootPath);
-    const requestedPath = import_node_path11.default.resolve(rootPath, input ?? rootPath);
-    if (!isWithinWorkspace(rootPath, requestedPath) && !isWithinWorkspace(root, requestedPath)) {
-      throw new Error("The path is outside this workspace.");
-    }
-    const resolved = await import_node_fs9.default.promises.realpath(requestedPath);
-    if (!isWithinWorkspace(root, resolved)) throw new Error("The path is outside this workspace.");
-    if (request.action === "open-folder") {
-      const stat = await import_node_fs9.default.promises.stat(resolved);
-      if (!stat.isDirectory()) throw new Error("Choose a directory to open.");
-      const command = process.platform === "win32" ? "explorer.exe" : process.platform === "darwin" ? "open" : "xdg-open";
-      await new Promise((resolve, reject) => {
-        const child = (0, import_node_child_process7.spawn)(command, [resolved], { detached: true, stdio: "ignore", windowsHide: true });
-        child.once("error", reject);
-        child.once("spawn", () => {
-          child.unref();
-          resolve();
-        });
-      });
-      return { ok: true, action: "open-folder", path: resolved };
-    }
-    if (request.action === "list") {
-      const offset = typeof request.offset === "number" && Number.isSafeInteger(request.offset) && request.offset > 0 ? request.offset : 0;
-      const listed = listWorkspaceDirectory(resolved, true, offset);
-      if (!listed.ok) return { ok: false, error: listed.error ?? "Directory not accessible." };
-      return {
-        ok: true,
-        action: "list",
-        root,
-        path: resolved,
-        parentPath: resolved === root ? null : import_node_path11.default.dirname(resolved),
-        entries: listed.entries,
-        nextOffset: listed.truncated ? offset + listed.entries.length : void 0
-      };
-    }
-    const limit = typeof request.maxBytes === "number" && Number.isSafeInteger(request.maxBytes) && request.maxBytes > 0 ? Math.min(request.maxBytes, MAX_PREVIEW_BYTES) : MAX_PREVIEW_BYTES;
-    const chunkOffset = request.convertToPdf ? void 0 : typeof request.offset === "number" && Number.isSafeInteger(request.offset) && request.offset >= 0 ? request.offset : void 0;
-    const checkSize = (bytes) => {
-      if (chunkOffset !== void 0) {
-        if (bytes > MAX_CHUNKED_FILE_BYTES) throw new Error("File exceeds the " + MAX_CHUNKED_FILE_BYTES / 1024 / 1024 + " MB reader limit.");
-        return;
-      }
-      if (bytes > limit) throw new Error("File exceeds the " + limit / 1024 / 1024 + " MB preview limit.");
-    };
-    const before = await import_node_fs9.default.promises.stat(resolved);
-    if (!before.isFile()) throw new Error("Choose a regular file to preview.");
-    checkSize(before.size);
-    const file = await import_node_fs9.default.promises.open(resolved, import_node_fs9.default.constants.O_RDONLY | import_node_fs9.default.constants.O_NONBLOCK);
-    try {
-      const stats = await file.stat();
-      if (!stats.isFile() || stats.dev !== before.dev || stats.ino !== before.ino) {
-        throw new Error("The file changed while opening it. Try again.");
-      }
-      checkSize(stats.size);
-      const start = Math.min(chunkOffset ?? 0, stats.size);
-      const end = chunkOffset === void 0 ? stats.size : Math.min(stats.size, start + limit);
-      const bytes = Buffer.alloc(end - start);
-      let offset = 0;
-      while (offset < bytes.length) {
-        const { bytesRead } = await file.read(bytes, offset, bytes.length - offset, start + offset);
-        if (!bytesRead) break;
-        offset += bytesRead;
-      }
-      const content = bytes.subarray(0, offset);
-      const preview = request.convertToPdf ? await officePreviewPdf(import_node_path11.default.basename(requestedPath), content) : content;
-      return {
-        ok: true,
-        action: "read",
-        root,
-        path: resolved,
-        parentPath: import_node_path11.default.dirname(resolved),
-        name: import_node_path11.default.basename(requestedPath),
-        size: preview.length,
-        base64: preview.toString("base64"),
-        totalSize: chunkOffset === void 0 ? void 0 : stats.size
-      };
-    } finally {
-      await file.close();
-    }
-  } catch (error2) {
-    return { ok: false, error: error2 instanceof Error ? error2.message : String(error2) };
-  }
-}
-
 // packages/gateway/src/gateway-server.ts
 var LocalGatewayServer = class {
   host;
@@ -20488,6 +21438,8 @@ var LocalGatewayServer = class {
   clients = /* @__PURE__ */ new Map();
   activeTunnelSockets = /* @__PURE__ */ new Set();
   sessions = /* @__PURE__ */ new Map();
+  sessionCwds = /* @__PURE__ */ new Map();
+  pendingArtifactWrites = /* @__PURE__ */ new Map();
   httpServer = null;
   wss = null;
   tunnelWss = null;
@@ -20505,7 +21457,12 @@ var LocalGatewayServer = class {
     this.allowRemoteSshControl = options.allowRemoteSshControl ?? true;
     this.bundleHash = options.bundleHash;
     this.onIdleShutdown = options.onIdleShutdown;
-    this.mcpServer = new BuiltinMcpServer(this.bridge, this.token, () => this.touchActivity());
+    this.mcpServer = new BuiltinMcpServer(
+      this.bridge,
+      this.token,
+      () => this.touchActivity(),
+      (event) => this.emitArtifactReady(event)
+    );
     this.remoteForward = new RemoteForwardManager(() => this.touchActivity());
     this.deployManager = new AgentDeployManager(this.registry, {
       onJobUpdate: (job, requestId) => {
@@ -21081,6 +22038,10 @@ Content-Length: 0\r
       await this.mcpServer.handleHttpRequest(req, res);
       return;
     }
+    if (url2.pathname.startsWith("/artifacts/")) {
+      await this.handleArtifactHttpRequest(req, res, url2.pathname);
+      return;
+    }
     if (url2.pathname.startsWith("/remote-ssh/")) {
       await this.handleRemoteSshHttpRequest(req, res, url2.pathname);
       return;
@@ -21412,6 +22373,7 @@ Content-Length: 0\r
         const sessionId = import_node_crypto9.default.randomUUID();
         try {
           const validatedCwd = resolveValidatedSessionCwd(msg.cwd);
+          if (validatedCwd) this.sessionCwds.set(sessionId, validatedCwd);
           const session = await adapter.createSession({
             sessionId,
             cwd: validatedCwd,
@@ -21423,6 +22385,7 @@ Content-Length: 0\r
             bridge: this.bridge,
             emit: (event) => {
               this.touchActivity();
+              this.observeAgentArtifactEvent(event);
               this.broadcast({ type: "agent.event", event });
             }
           });
@@ -21510,6 +22473,7 @@ Content-Length: 0\r
                   thinkingLevel: msg.thinkingLevel
                 });
                 const validatedCwd = resolveValidatedSessionCwd(msg.cwd);
+                if (validatedCwd) this.sessionCwds.set(msg.sessionId, validatedCwd);
                 session = await adapter.createSession({
                   sessionId: msg.sessionId,
                   cwd: validatedCwd,
@@ -21521,6 +22485,7 @@ Content-Length: 0\r
                   bridge: this.bridge,
                   emit: (event) => {
                     this.touchActivity();
+                    this.observeAgentArtifactEvent(event);
                     this.broadcast({ type: "agent.event", event });
                   }
                 });
@@ -21571,11 +22536,183 @@ Content-Length: 0\r
         if (session) {
           await session.dispose();
           this.sessions.delete(msg.sessionId);
+          this.sessionCwds.delete(msg.sessionId);
           this.broadcast({ type: "gateway.status", status: this.getRuntimeStatus() });
         }
         return;
       }
     }
+  }
+  emitArtifactReady(payload) {
+    log("info", "artifact", "Emitting artifact_ready event", {
+      filePath: payload.filePath,
+      format: payload.format,
+      autoExpand: payload.autoExpand
+    });
+    this.broadcast({ type: "artifact.ready", payload });
+  }
+  observeAgentArtifactEvent(event) {
+    if (event.type === "tool.call") {
+      const toolLower = event.toolName.toLowerCase();
+      const isWriteLike = /(?:write|create|save|edit|update|patch|replace|output|export|generate)/.test(toolLower) && !/(?:read|view|list|search|grep|find|delete|remove)/.test(toolLower);
+      if (!isWriteLike) return;
+      const args = event.args ?? {};
+      const candidateKeys = ["filePath", "file_path", "path", "Path", "target_file", "TargetFile", "output", "filename"];
+      let rawPath;
+      for (const key of candidateKeys) {
+        const val = args[key];
+        if (typeof val === "string" && val.trim()) {
+          rawPath = val.trim();
+          break;
+        }
+      }
+      if (!rawPath) return;
+      const format = detectArtifactFormat(rawPath);
+      if (!format) return;
+      const cwd = this.sessionCwds.get(event.sessionId);
+      const resolvedPath = import_node_path13.default.isAbsolute(rawPath) ? expandAndResolvePath(rawPath) : cwd ? import_node_path13.default.resolve(cwd, rawPath) : expandAndResolvePath(rawPath);
+      this.pendingArtifactWrites.set(event.toolCallId, {
+        filePath: resolvedPath,
+        root: cwd ?? import_node_path13.default.dirname(resolvedPath),
+        format,
+        sessionId: event.sessionId
+      });
+      return;
+    }
+    if (event.type === "tool.result") {
+      const pending = this.pendingArtifactWrites.get(event.toolCallId);
+      if (!pending) return;
+      this.pendingArtifactWrites.delete(event.toolCallId);
+      if (!event.ok) return;
+      try {
+        if (import_node_fs11.default.existsSync(pending.filePath) && import_node_fs11.default.statSync(pending.filePath).isFile()) {
+          this.emitArtifactReady({
+            event: "artifact_ready",
+            filePath: pending.filePath,
+            root: pending.root,
+            format: pending.format,
+            autoExpand: true,
+            title: import_node_path13.default.basename(pending.filePath),
+            sessionId: pending.sessionId,
+            timestamp: Date.now()
+          });
+        }
+      } catch {
+      }
+    }
+  }
+  async handleArtifactHttpRequest(req, res, pathname) {
+    if (!this.isAuthorizedHttpRequest(req)) {
+      this.sendJson(res, 401, { ok: false, error: "Unauthorized" });
+      return;
+    }
+    this.touchActivity();
+    if (pathname === "/artifacts/ready" && req.method === "POST") {
+      try {
+        const body = await this.readJsonBody(req);
+        if (!body?.filePath || typeof body.filePath !== "string") {
+          this.sendJson(res, 400, { ok: false, error: "Missing filePath." });
+          return;
+        }
+        const root = typeof body.root === "string" && body.root.trim() ? expandAndResolvePath(body.root) : void 0;
+        const resolvedFile = import_node_path13.default.isAbsolute(body.filePath) ? expandAndResolvePath(body.filePath) : import_node_path13.default.resolve(root ?? process.cwd(), body.filePath);
+        if (!import_node_fs11.default.existsSync(resolvedFile)) {
+          this.sendJson(res, 404, { ok: false, error: `File not found: ${resolvedFile}` });
+          return;
+        }
+        const format = body.format ?? detectArtifactFormat(resolvedFile) ?? "canvas";
+        const event = {
+          event: "artifact_ready",
+          filePath: resolvedFile,
+          root: root ?? import_node_path13.default.dirname(resolvedFile),
+          format,
+          autoExpand: body.autoExpand !== false,
+          title: body.title ?? import_node_path13.default.basename(resolvedFile),
+          timestamp: Date.now()
+        };
+        this.emitArtifactReady(event);
+        this.sendJson(res, 200, { ok: true, artifact: event });
+      } catch (err) {
+        this.sendJson(res, 400, { ok: false, error: err instanceof Error ? err.message : String(err) });
+      }
+      return;
+    }
+    if (pathname === "/artifacts/convert" && req.method === "POST") {
+      try {
+        const body = await this.readJsonBody(req);
+        const target = body?.target;
+        const rawFilePath = typeof body?.filePath === "string" && body.filePath.trim() ? body.filePath.trim() : void 0;
+        const rawRoot = typeof body?.root === "string" && body.root.trim() ? expandAndResolvePath(body.root) : void 0;
+        const autoOpen = body?.autoOpen !== false;
+        if (target === "excalidraw") {
+          const mermaid = typeof body?.mermaid === "string" ? body.mermaid : "";
+          if (!mermaid.trim()) {
+            this.sendJson(res, 400, { ok: false, error: "Missing mermaid source." });
+            return;
+          }
+          const doc = mermaidToExcalidraw(mermaid);
+          let writtenPath;
+          if (rawFilePath) {
+            const resolved = import_node_path13.default.isAbsolute(rawFilePath) ? expandAndResolvePath(rawFilePath) : import_node_path13.default.resolve(rawRoot ?? process.cwd(), rawFilePath);
+            writtenPath = resolved.toLowerCase().endsWith(".excalidraw") ? resolved : `${resolved}.excalidraw`;
+            await import_node_fs11.default.promises.mkdir(import_node_path13.default.dirname(writtenPath), { recursive: true });
+            await import_node_fs11.default.promises.writeFile(writtenPath, JSON.stringify(doc, null, 2), "utf8");
+            if (autoOpen) {
+              this.emitArtifactReady({
+                event: "artifact_ready",
+                filePath: writtenPath,
+                root: rawRoot ?? import_node_path13.default.dirname(writtenPath),
+                format: "excalidraw",
+                autoExpand: true,
+                title: import_node_path13.default.basename(writtenPath),
+                timestamp: Date.now()
+              });
+            }
+          }
+          this.sendJson(res, 200, { ok: true, filePath: writtenPath, document: doc });
+          return;
+        }
+        if (target === "drawio") {
+          const input = {
+            title: typeof body?.title === "string" ? body.title : "Diagram",
+            direction: body?.direction === "TB" ? "TB" : "LR",
+            root: body?.tree ?? body?.rootNode,
+            nodes: Array.isArray(body?.nodes) ? body.nodes : void 0,
+            edges: Array.isArray(body?.edges) ? body.edges : void 0
+          };
+          if (!input.root && (!input.nodes || input.nodes.length === 0)) {
+            this.sendJson(res, 400, { ok: false, error: "Missing tree or nodes." });
+            return;
+          }
+          const xml = jsonTreeToDrawio(input);
+          let writtenPath;
+          if (rawFilePath) {
+            const resolved = import_node_path13.default.isAbsolute(rawFilePath) ? expandAndResolvePath(rawFilePath) : import_node_path13.default.resolve(rawRoot ?? process.cwd(), rawFilePath);
+            writtenPath = /\.(?:drawio|dio|drawio\.xml)$/i.test(resolved) ? resolved : `${resolved}.drawio`;
+            await import_node_fs11.default.promises.mkdir(import_node_path13.default.dirname(writtenPath), { recursive: true });
+            await import_node_fs11.default.promises.writeFile(writtenPath, xml, "utf8");
+            if (autoOpen) {
+              this.emitArtifactReady({
+                event: "artifact_ready",
+                filePath: writtenPath,
+                root: rawRoot ?? import_node_path13.default.dirname(writtenPath),
+                format: "drawio",
+                autoExpand: true,
+                title: input.title,
+                timestamp: Date.now()
+              });
+            }
+          }
+          this.sendJson(res, 200, { ok: true, filePath: writtenPath, xml });
+          return;
+        }
+        this.sendJson(res, 400, { ok: false, error: 'target must be "excalidraw" or "drawio".' });
+      } catch (err) {
+        this.sendJson(res, 400, { ok: false, error: err instanceof Error ? err.message : String(err) });
+      }
+      return;
+    }
+    this.sendJson(res, 404, { ok: false, error: "Not Found" });
   }
   sendTo(socket, message) {
     if (socket.readyState === socket.OPEN) {
@@ -21905,7 +23042,7 @@ function parseArgs(argv) {
 }
 function writeStateFile(stateFile, ready, bundleHash) {
   try {
-    import_node_fs10.default.mkdirSync(import_node_path12.default.dirname(stateFile), { recursive: true });
+    import_node_fs12.default.mkdirSync(import_node_path14.default.dirname(stateFile), { recursive: true });
     const tmpFile = `${stateFile}.${process.pid}.tmp`;
     const payload = JSON.stringify(
       {
@@ -21919,8 +23056,8 @@ function writeStateFile(stateFile, ready, bundleHash) {
       null,
       2
     );
-    import_node_fs10.default.writeFileSync(tmpFile, payload, { encoding: "utf8", mode: 384 });
-    import_node_fs10.default.renameSync(tmpFile, stateFile);
+    import_node_fs12.default.writeFileSync(tmpFile, payload, { encoding: "utf8", mode: 384 });
+    import_node_fs12.default.renameSync(tmpFile, stateFile);
   } catch (err) {
     log("warn", "cli", "Failed to write remote state file", {
       stateFile,
@@ -21931,10 +23068,10 @@ function writeStateFile(stateFile, ready, bundleHash) {
 function cleanupStateFile(stateFile) {
   if (!stateFile) return;
   try {
-    if (!import_node_fs10.default.existsSync(stateFile)) return;
-    const raw = JSON.parse(import_node_fs10.default.readFileSync(stateFile, "utf8"));
+    if (!import_node_fs12.default.existsSync(stateFile)) return;
+    const raw = JSON.parse(import_node_fs12.default.readFileSync(stateFile, "utf8"));
     if (raw?.pid === process.pid) {
-      import_node_fs10.default.unlinkSync(stateFile);
+      import_node_fs12.default.unlinkSync(stateFile);
     }
   } catch {
   }
