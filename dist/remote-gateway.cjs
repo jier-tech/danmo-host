@@ -34,9 +34,9 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
   mod
 ));
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/constants.js
+// packages/gateway/node_modules/ws/lib/constants.js
 var require_constants = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/constants.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/constants.js"(exports2, module2) {
     "use strict";
     var BINARY_TYPES = ["nodebuffer", "arraybuffer", "fragments"];
     var hasBlob = typeof Blob !== "undefined";
@@ -57,9 +57,9 @@ var require_constants = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/buffer-util.js
+// packages/gateway/node_modules/ws/lib/buffer-util.js
 var require_buffer_util = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/buffer-util.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/buffer-util.js"(exports2, module2) {
     "use strict";
     var { websocketMask, websocketUnmask } = require("http");
     var {
@@ -145,9 +145,9 @@ var require_buffer_util = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/limiter.js
+// packages/gateway/node_modules/ws/lib/limiter.js
 var require_limiter = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/limiter.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/limiter.js"(exports2, module2) {
     "use strict";
     var kDone = /* @__PURE__ */ Symbol("kDone");
     var kRun = /* @__PURE__ */ Symbol("kRun");
@@ -195,9 +195,9 @@ var require_limiter = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/permessage-deflate.js
+// packages/gateway/node_modules/ws/lib/permessage-deflate.js
 var require_permessage_deflate = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/permessage-deflate.js"(exports2, module2) {
     "use strict";
     var zlib = require("zlib");
     var bufferUtil = require_buffer_util();
@@ -577,9 +577,9 @@ var require_permessage_deflate = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/validation.js
+// packages/gateway/node_modules/ws/lib/validation.js
 var require_validation = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/validation.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/validation.js"(exports2, module2) {
     "use strict";
     var { isUtf8 } = require("buffer");
     var { hasBlob } = require_constants();
@@ -778,9 +778,9 @@ var require_validation = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/receiver.js
+// packages/gateway/node_modules/ws/lib/receiver.js
 var require_receiver = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/receiver.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/receiver.js"(exports2, module2) {
     "use strict";
     var { Writable: Writable2 } = require("stream");
     var PerMessageDeflate2 = require_permessage_deflate();
@@ -1412,9 +1412,9 @@ var require_receiver = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/sender.js
+// packages/gateway/node_modules/ws/lib/sender.js
 var require_sender = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/sender.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/sender.js"(exports2, module2) {
     "use strict";
     var { Duplex } = require("stream");
     var { randomFillSync } = require("crypto");
@@ -1908,9 +1908,9 @@ var require_sender = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/event-target.js
+// packages/gateway/node_modules/ws/lib/event-target.js
 var require_event_target = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/event-target.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/event-target.js"(exports2, module2) {
     "use strict";
     var { kForOnEventAttribute, kListener } = require_constants();
     var kCode = /* @__PURE__ */ Symbol("kCode");
@@ -2137,9 +2137,9 @@ var require_event_target = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/extension.js
+// packages/gateway/node_modules/ws/lib/extension.js
 var require_extension = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/extension.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/extension.js"(exports2, module2) {
     "use strict";
     var { tokenChars } = require_validation();
     function push(dest, name, elem) {
@@ -2290,9 +2290,9 @@ var require_extension = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket.js
+// packages/gateway/node_modules/ws/lib/websocket.js
 var require_websocket = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/websocket.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events");
     var https = require("https");
@@ -3232,9 +3232,9 @@ var require_websocket = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/stream.js
+// packages/gateway/node_modules/ws/lib/stream.js
 var require_stream = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/stream.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/stream.js"(exports2, module2) {
     "use strict";
     var WebSocket2 = require_websocket();
     var { Duplex } = require("stream");
@@ -3330,9 +3330,9 @@ var require_stream = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/subprotocol.js
+// packages/gateway/node_modules/ws/lib/subprotocol.js
 var require_subprotocol = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/subprotocol.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/subprotocol.js"(exports2, module2) {
     "use strict";
     var { tokenChars } = require_validation();
     function parse2(header) {
@@ -3375,9 +3375,9 @@ var require_subprotocol = __commonJS({
   }
 });
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket-server.js
+// packages/gateway/node_modules/ws/lib/websocket-server.js
 var require_websocket_server = __commonJS({
-  "../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/lib/websocket-server.js"(exports2, module2) {
+  "packages/gateway/node_modules/ws/lib/websocket-server.js"(exports2, module2) {
     "use strict";
     var EventEmitter = require("events");
     var http2 = require("http");
@@ -3779,32 +3779,30 @@ var require_websocket_server = __commonJS({
   }
 });
 
-// src/cli.ts
+// packages/gateway/src/cli.ts
 var import_node_fs10 = __toESM(require("node:fs"), 1);
 var import_node_path11 = __toESM(require("node:path"), 1);
 
-// ../shared/dist/index.js
+// packages/shared/src/index.ts
+var DANMO_HOST_REPO = "jier-tech/danmo-host";
+var DANMO_HOST_REPO_URL = `https://github.com/${DANMO_HOST_REPO}`;
+var DANMO_HOST_RELEASES_URL = `${DANMO_HOST_REPO_URL}/releases/latest`;
+var DANMO_HOST_RAW_BASE_URL = `https://raw.githubusercontent.com/${DANMO_HOST_REPO}/main`;
 var DEFAULT_IDLE_TIMEOUT_MS = 5 * 60 * 1e3;
 var DEFAULT_DEV_PORT = 17890;
-var DEFAULT_DEV_TOKEN = "ex-agent-dev-token";
+var DEFAULT_DEV_TOKEN = "danmo-dev-token";
 function isDeepSeekOfficialMissingApiKey(message) {
   return /\bno API key for provider route ["']?deepseek-official(?=["'\s;]|$)/i.test(message);
 }
 var IPV4_LOOPBACK_RE = /^127\.(?:25[0-5]|2[0-4]\d|1?\d?\d)\.(?:25[0-5]|2[0-4]\d|1?\d?\d)\.(?:25[0-5]|2[0-4]\d|1?\d?\d)$/;
 function normalizeLoopbackHostForTunnel(rawHost) {
   const bare = String(rawHost ?? "").trim().replace(/^\[|\]$/g, "").replace(/\.$/, "").toLowerCase();
-  if (!bare)
-    return null;
-  if (bare === "localhost")
-    return "localhost";
-  if (bare === "0.0.0.0")
-    return "127.0.0.1";
-  if (bare === "::1" || bare === "0:0:0:0:0:0:0:1")
-    return "::1";
-  if (bare === "::" || bare === "0:0:0:0:0:0:0:0")
-    return "::1";
-  if (IPV4_LOOPBACK_RE.test(bare))
-    return bare;
+  if (!bare) return null;
+  if (bare === "localhost") return "localhost";
+  if (bare === "0.0.0.0") return "127.0.0.1";
+  if (bare === "::1" || bare === "0:0:0:0:0:0:0:1") return "::1";
+  if (bare === "::" || bare === "0:0:0:0:0:0:0:0") return "::1";
+  if (IPV4_LOOPBACK_RE.test(bare)) return bare;
   return null;
 }
 var BROWSER_TOOL_DEFINITIONS = [
@@ -3882,12 +3880,12 @@ var BROWSER_TOOL_DEFINITIONS = [
   }
 ];
 
-// src/gateway-server.ts
+// packages/gateway/src/gateway-server.ts
 var import_node_crypto9 = __toESM(require("node:crypto"), 1);
 var import_node_http = __toESM(require("node:http"), 1);
 var import_node_net3 = __toESM(require("node:net"), 1);
 
-// ../../node_modules/.pnpm/ws@8.23.1/node_modules/ws/wrapper.mjs
+// packages/gateway/node_modules/ws/wrapper.mjs
 var import_stream = __toESM(require_stream(), 1);
 var import_extension = __toESM(require_extension(), 1);
 var import_permessage_deflate = __toESM(require_permessage_deflate(), 1);
@@ -3898,7 +3896,7 @@ var import_websocket = __toESM(require_websocket(), 1);
 var import_websocket_server = __toESM(require_websocket_server(), 1);
 var wrapper_default = import_websocket.default;
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/jsonrpc.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/core/jsonrpc.js
 var CANCEL_REQUEST_METHOD = "$/cancel_request";
 function treatSessionNotFoundAsSuccess(method, response, success) {
   if (method !== "session/close" && method !== "session/delete") {
@@ -4842,7 +4840,7 @@ function protocolErrorResponse(error2) {
   };
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/stream-limits.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/core/stream-limits.js
 var DEFAULT_MAX_MESSAGE_BYTES = 32 * 1024 * 1024;
 var MessageTooLargeError = class extends Error {
   maxMessageBytes;
@@ -4901,7 +4899,7 @@ var MessageBuffer = class {
   }
 };
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/line-buffer.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/core/line-buffer.js
 var newline = 10;
 var carriageReturn = 13;
 var LineBuffer = class {
@@ -4988,7 +4986,7 @@ function stripCarriageReturn(line) {
   return line[line.byteLength - 1] === carriageReturn ? line.subarray(0, -1) : line;
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/stream.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/core/stream.js
 function failureAfterQueued() {
   let waiting;
   return {
@@ -5118,7 +5116,7 @@ function ndJsonStream(output, input, options = {}) {
   return { readable, writable };
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/schema/index.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/v1/schema/index.js
 var AGENT_METHODS = {
   initialize: "initialize",
   authenticate: "authenticate",
@@ -5149,7 +5147,7 @@ var CLIENT_METHODS = {
 };
 var PROTOCOL_VERSION = 1;
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/util.js
+// packages/gateway/node_modules/zod/v4/core/util.js
 var util_exports = {};
 __export(util_exports, {
   BIGINT_FORMAT_RANGES: () => BIGINT_FORMAT_RANGES,
@@ -6005,7 +6003,7 @@ function constantCatch(value) {
   return fn;
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/core.js
+// packages/gateway/node_modules/zod/v4/core/core.js
 var _a;
 var NEVER = /* @__PURE__ */ Object.freeze({
   status: "aborted"
@@ -6126,7 +6124,7 @@ function config(newConfig) {
   return globalConfig;
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/errors.js
+// packages/gateway/node_modules/zod/v4/core/errors.js
 function _getMessage() {
   const internals = this._zod;
   internals.message ?? (internals.message = JSON.stringify(internals.def, jsonStringifyReplacer, 2));
@@ -6241,7 +6239,7 @@ function formatError(error2, mapper = (issue2) => issue2.message) {
   return fieldErrors;
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/parse.js
+// packages/gateway/node_modules/zod/v4/core/parse.js
 function finalizeParams(callee, params) {
   return { callee: params?.callee ?? callee, Err: params?.Err };
 }
@@ -6389,7 +6387,7 @@ var _safeDecodeAsync = (_Err) => async (schema, value, _ctx) => {
   return _safeParseAsync(_Err)(schema, value, _ctx);
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/regexes.js
+// packages/gateway/node_modules/zod/v4/core/regexes.js
 var cuid = /^[cC][0-9a-z]{6,}$/;
 var cuid2 = /^[0-9a-z]+$/;
 var ulid = /^[0-7][0-9A-HJKMNP-TV-Za-hjkmnp-tv-z]{25}$/;
@@ -6448,7 +6446,7 @@ var _null = /^null$/i;
 var lowercase = /^[^A-Z]*$/;
 var uppercase = /^[^a-z]*$/;
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/checks.js
+// packages/gateway/node_modules/zod/v4/core/checks.js
 var $ZodCheck = /* @__PURE__ */ $constructor("$ZodCheck", (inst, def) => {
   var _a3;
   inst._zod ?? (inst._zod = {});
@@ -6768,7 +6766,7 @@ var $ZodCheckOverwrite = /* @__PURE__ */ $constructor("$ZodCheckOverwrite", (ins
   };
 });
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/doc.js
+// packages/gateway/node_modules/zod/v4/core/doc.js
 var Doc = class {
   constructor(args = [], closed = {}) {
     this.content = [];
@@ -6809,14 +6807,14 @@ ${content.join("\n")}
   }
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/versions.js
+// packages/gateway/node_modules/zod/v4/core/versions.js
 var version = {
   major: 4,
   minor: 6,
   patch: 7
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/schemas.js
+// packages/gateway/node_modules/zod/v4/core/schemas.js
 var $ZodType = /* @__PURE__ */ $constructor("$ZodType", (inst, def) => {
   var _a3;
   inst ?? (inst = {});
@@ -8400,7 +8398,7 @@ function handleRefineResult(result, payload, input, inst) {
   }
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/memoizer.js
+// packages/gateway/node_modules/zod/v4/core/memoizer.js
 var $ZodCyclicError = class extends Error {
   constructor() {
     super(`Cannot parse a reference cycle that closes through a transform`);
@@ -8674,7 +8672,7 @@ function isBackEdge(ctx, value) {
   return backEdges !== void 0 && isRef(value) && backEdges.has(value);
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/locales/en.js
+// packages/gateway/node_modules/zod/v4/locales/en.js
 var error = () => {
   const Sizable = {
     string: { unit: "characters", verb: "to have" },
@@ -8799,7 +8797,7 @@ function en_default() {
   };
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/registries.js
+// packages/gateway/node_modules/zod/v4/core/registries.js
 var _a2;
 var $ZodRegistry = class {
   constructor() {
@@ -8847,7 +8845,7 @@ function registry() {
 (_a2 = globalThis).__zod_globalRegistry ?? (_a2.__zod_globalRegistry = registry());
 var globalRegistry = globalThis.__zod_globalRegistry;
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/api.js
+// packages/gateway/node_modules/zod/v4/core/api.js
 function snapshotChecks(def) {
   if (def.checks)
     def.checks = [...def.checks];
@@ -9362,7 +9360,7 @@ function _check(fn, params) {
   return ch;
 }
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/to-json-schema.js
+// packages/gateway/node_modules/zod/v4/core/to-json-schema.js
 function assignProps(target, ...sources) {
   for (const source of sources) {
     for (const key of Reflect.ownKeys(source)) {
@@ -9892,7 +9890,7 @@ var createStandardJSONSchemaMethod = (schema, io, processors = {}) => (params) =
   return finalize(ctx, schema);
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/core/json-schema-processors.js
+// packages/gateway/node_modules/zod/v4/core/json-schema-processors.js
 var narrowMin = (agg, key, value) => {
   if (agg[key] === void 0 || value > agg[key])
     agg[key] = value;
@@ -10430,7 +10428,7 @@ var optionalProcessor = (schema, ctx, _json, params) => {
   seen.ref = def.innerType;
 };
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/errors.js
+// packages/gateway/node_modules/zod/v4/classic/errors.js
 var _installedErrorProtos = /* @__PURE__ */ new WeakSet([Object.prototype, Error.prototype]);
 function _lazyMethod(proto, key, make) {
   Object.defineProperty(proto, key, {
@@ -10475,7 +10473,7 @@ var ZodRealError = /* @__PURE__ */ $constructor("ZodError", initializer2, void 0
   Parent: Error
 });
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/parse.js
+// packages/gateway/node_modules/zod/v4/classic/parse.js
 var parse = /* @__PURE__ */ _parse(ZodRealError);
 var parseAsync = /* @__PURE__ */ _parseAsync(ZodRealError);
 var safeParse = /* @__PURE__ */ _safeParse(ZodRealError);
@@ -10489,7 +10487,7 @@ var safeDecode = /* @__PURE__ */ _safeDecode(ZodRealError);
 var safeEncodeAsync = /* @__PURE__ */ _safeEncodeAsync(ZodRealError);
 var safeDecodeAsync = /* @__PURE__ */ _safeDecodeAsync(ZodRealError);
 
-// ../../node_modules/.pnpm/zod@4.6.7/node_modules/zod/v4/classic/schemas.js
+// packages/gateway/node_modules/zod/v4/classic/schemas.js
 function _ensureDefaultLocale() {
   if (!globalConfig.localeError)
     config(en_default());
@@ -11413,7 +11411,7 @@ function preprocess(fn, schema) {
   });
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/schema-deserialize.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/core/schema-deserialize.js
 var skippedItem = /* @__PURE__ */ Symbol("skippedItem");
 function defaultOnError(schema, fallback) {
   return schema.catch(fallback);
@@ -11523,7 +11521,7 @@ function untaggedFallback(schema, key, rule) {
   });
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/schema/zod.gen.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/v1/schema/zod.gen.js
 var zRequestId = union([wideInt(), string2()]).nullable();
 var zSessionId = string2();
 var zWriteTextFileRequest = object({
@@ -12801,7 +12799,7 @@ var zCancelRequestNotification = object({
   _meta: defaultOnError(record(string2(), unknown()).nullish(), () => void 0)
 });
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/app-handlers.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/core/app-handlers.js
 function parseParams(parser, params) {
   if (!parser) {
     return params;
@@ -12851,10 +12849,10 @@ function registerAppNotification(builder, spec, context, handler) {
   }
 }
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/core/connection-access.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/core/connection-access.js
 var connectionContextOf = /* @__PURE__ */ Symbol("connectionContextOf");
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/stable/bindings.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/v1/stable/bindings.js
 var initializedConnections = /* @__PURE__ */ new WeakSet();
 function agentInitializationGate(enabled) {
   return {
@@ -13801,12 +13799,12 @@ var TerminalHandle = class _TerminalHandle {
   }
 };
 
-// ../../node_modules/.pnpm/@agentclientprotocol+sdk@2.12.1_zod@4.6.7/node_modules/@agentclientprotocol/sdk/dist/v1/stable/acp.js
+// packages/gateway/node_modules/@agentclientprotocol/sdk/dist/v1/stable/acp.js
 function ndJsonStream2(output, input, options) {
   return ndJsonStream(output, input, options);
 }
 
-// src/agent-auth.ts
+// packages/gateway/src/agent-auth.ts
 var import_node_crypto = __toESM(require("node:crypto"), 1);
 var import_promises = __toESM(require("node:fs/promises"), 1);
 var import_node_os = __toESM(require("node:os"), 1);
@@ -13836,7 +13834,7 @@ async function runAgentAuth(adapter, request, signal, bridge) {
   let cleanupProbe;
   try {
     signal.throwIfAborted();
-    cwd = await import_promises.default.mkdtemp(import_node_path.default.join(import_node_os.default.tmpdir(), "ex-agent-auth-"));
+    cwd = await import_promises.default.mkdtemp(import_node_path.default.join(import_node_os.default.tmpdir(), "danmo-auth-"));
     const ctx = {
       sessionId: import_node_crypto.default.randomUUID(),
       cwd,
@@ -13907,7 +13905,7 @@ async function runAgentAuth(adapter, request, signal, bridge) {
   }
 }
 
-// src/adapters/acp-adapter.ts
+// packages/gateway/src/adapters/acp-adapter.ts
 var import_node_child_process2 = require("node:child_process");
 var import_node_crypto2 = __toESM(require("node:crypto"), 1);
 var import_node_fs3 = __toESM(require("node:fs"), 1);
@@ -13916,7 +13914,7 @@ var import_node_path4 = __toESM(require("node:path"), 1);
 var import_node_stream = require("node:stream");
 var import_node_util = require("node:util");
 
-// src/logger.ts
+// packages/gateway/src/logger.ts
 function log(level, scope, message, meta2) {
   const ts = (/* @__PURE__ */ new Date()).toISOString();
   const suffix = meta2 === void 0 ? "" : ` ${safeStringify(meta2)}`;
@@ -13931,12 +13929,12 @@ function safeStringify(value) {
   }
 }
 
-// src/adapters/acp-mcp.ts
+// packages/gateway/src/adapters/acp-mcp.ts
 var import_node_fs = __toESM(require("node:fs"), 1);
 var import_node_path2 = __toESM(require("node:path"), 1);
 var import_node_url = require("node:url");
 var import_meta = {};
-var EX_AGENT_BROWSER_MCP_NAME = "ex-agent-browser";
+var DANMO_BROWSER_MCP_NAME = "danmo-browser";
 var currentDir = (() => {
   try {
     if (typeof __dirname === "string" && __dirname) {
@@ -13973,7 +13971,7 @@ function buildAcpBrowserMcpServers(opts) {
     return [
       {
         type: "http",
-        name: EX_AGENT_BROWSER_MCP_NAME,
+        name: DANMO_BROWSER_MCP_NAME,
         url: opts.mcpUrl,
         headers: [
           {
@@ -13988,18 +13986,18 @@ function buildAcpBrowserMcpServers(opts) {
   const relayArgs = relayScript ? [relayScript] : [import_node_path2.default.resolve(process.argv[1] ?? ""), "--mcp-stdio-relay"];
   return [
     {
-      name: EX_AGENT_BROWSER_MCP_NAME,
+      name: DANMO_BROWSER_MCP_NAME,
       command: process.execPath,
       args: relayArgs,
       env: [
-        { name: "EX_AGENT_MCP_URL", value: opts.mcpUrl },
-        { name: "EX_AGENT_MCP_TOKEN", value: opts.token }
+        { name: "DANMO_MCP_URL", value: opts.mcpUrl },
+        { name: "DANMO_MCP_TOKEN", value: opts.token }
       ]
     }
   ];
 }
 
-// src/adapters/install-recipes.ts
+// packages/gateway/src/adapters/install-recipes.ts
 function npmRecipe(packageName, opts) {
   return {
     id: opts?.id ?? "npm",
@@ -14191,14 +14189,18 @@ function getInstallRecipesForAdapter(adapterId, installHint, platform = process.
   ];
 }
 
-// src/adapters/process-utils.ts
+// packages/gateway/src/adapters/process-utils.ts
 var import_node_child_process = require("node:child_process");
 var import_node_fs2 = __toESM(require("node:fs"), 1);
 var import_node_os2 = __toESM(require("node:os"), 1);
 var import_node_path3 = __toESM(require("node:path"), 1);
 var WIN_EXT_PRIORITY = [".exe", ".cmd", ".bat", ".com", ".ps1"];
 function getManagedToolsPrefix() {
-  return import_node_path3.default.join(import_node_os2.default.homedir(), ".ex-agent-cli", "tools");
+  return import_node_path3.default.join(import_node_os2.default.homedir(), ".danmo", "tools");
+}
+function getLegacyManagedToolsBinDir() {
+  const prefix = import_node_path3.default.join(import_node_os2.default.homedir(), ".ex-agent-cli", "tools");
+  return process.platform === "win32" ? prefix : import_node_path3.default.join(prefix, "bin");
 }
 function getManagedToolsBinDir() {
   const prefix = getManagedToolsPrefix();
@@ -14206,7 +14208,7 @@ function getManagedToolsBinDir() {
 }
 function getExtraBinDirs(env = process.env) {
   const home = import_node_os2.default.homedir();
-  const dirs = [getManagedToolsBinDir()];
+  const dirs = [getManagedToolsBinDir(), getLegacyManagedToolsBinDir()];
   if (process.platform === "win32") {
     const appData = env.APPDATA || process.env.APPDATA;
     const localAppData = env.LOCALAPPDATA || process.env.LOCALAPPDATA;
@@ -14388,7 +14390,7 @@ function killProcessTree(child) {
   }
 }
 
-// src/adapters/acp-adapter.ts
+// packages/gateway/src/adapters/acp-adapter.ts
 var DEFAULT_ACP_THINKING_LEVELS = [
   { value: "default", labelZh: "\u9ED8\u8BA4", labelEn: "Default" },
   { value: "low", labelZh: "\u4F4E", labelEn: "Low" },
@@ -14537,7 +14539,7 @@ function parseDataUrlImage(img) {
 function materializeTempImages(images) {
   if (images.length === 0) return { paths: [], cleanup: () => {
   } };
-  const tempDir = import_node_path4.default.join(import_node_os3.default.tmpdir(), "ex-agent-cli-acp-images");
+  const tempDir = import_node_path4.default.join(import_node_os3.default.tmpdir(), "danmo-acp-images");
   const created = [];
   try {
     import_node_fs3.default.mkdirSync(tempDir, { recursive: true });
@@ -14784,8 +14786,8 @@ var AcpAgentSession = class {
     const env = {
       ...process.env,
       ...this.extraEnv,
-      EX_AGENT_MCP_URL: this.ctx.mcpUrl,
-      EX_AGENT_MCP_TOKEN: this.ctx.token
+      DANMO_MCP_URL: this.ctx.mcpUrl,
+      DANMO_MCP_TOKEN: this.ctx.token
     };
     if (this.adapterId === "deepseek-harness" && process.platform === "win32" && !env.DEEPSEEK_API_KEY?.trim()) {
       const key = await readWindowsUserDeepSeekApiKey();
@@ -14826,7 +14828,7 @@ var AcpAgentSession = class {
     const output = import_node_stream.Writable.toWeb(child.stdin);
     const input = import_node_stream.Readable.toWeb(child.stdout);
     const stream = ndJsonStream2(output, input);
-    const app = client({ name: `ex-agent-cli-${this.adapterId}` }).onNotification("session/update", ({ params }) => {
+    const app = client({ name: `danmo-${this.adapterId}` }).onNotification("session/update", ({ params }) => {
       this.handleSessionUpdate(params);
     }).onRequest(
       "session/request_permission",
@@ -14839,7 +14841,7 @@ var AcpAgentSession = class {
       {
         protocolVersion: PROTOCOL_VERSION,
         clientInfo: {
-          name: "ex-agent-cli",
+          name: "danmo",
           version: "0.1.0"
         },
         clientCapabilities: {
@@ -15409,7 +15411,7 @@ ${stderrHint}` : rawMessage;
   }
 };
 
-// src/adapters/acp-presets.ts
+// packages/gateway/src/adapters/acp-presets.ts
 var BUILTIN_ACP_PRESETS = [
   // --- Open-source / native ACP coding agents ---
   {
@@ -15647,16 +15649,20 @@ var BUILTIN_ACP_PRESETS = [
   }
 ];
 
-// src/adapters/agent-store.ts
+// packages/gateway/src/adapters/agent-store.ts
 var import_node_fs4 = __toESM(require("node:fs"), 1);
 var import_node_os4 = __toESM(require("node:os"), 1);
 var import_node_path5 = __toESM(require("node:path"), 1);
 var VALID_ID_RE = /^[a-z0-9][a-z0-9._-]{0,63}$/;
 var RESERVED_IDS = /* @__PURE__ */ new Set(["demo", "pi", "codex", "cursor", "hermes"]);
 function resolveStorePath() {
-  if (process.env.EX_AGENT_CONFIG_PATH?.trim()) {
-    return import_node_path5.default.resolve(process.env.EX_AGENT_CONFIG_PATH.trim());
+  const envPath = process.env.DANMO_CONFIG_PATH?.trim() || process.env.EX_AGENT_CONFIG_PATH?.trim();
+  if (envPath) {
+    return import_node_path5.default.resolve(envPath);
   }
+  return import_node_path5.default.join(import_node_os4.default.homedir(), ".danmo", "agents.json");
+}
+function getLegacyStorePath() {
   return import_node_path5.default.join(import_node_os4.default.homedir(), ".ex-agent-cli", "agents.json");
 }
 function sanitizeEnv(env) {
@@ -15721,8 +15727,9 @@ var AgentConfigStore = class {
   }
   load() {
     try {
-      if (!import_node_fs4.default.existsSync(this.filePath)) return;
-      const raw = JSON.parse(import_node_fs4.default.readFileSync(this.filePath, "utf8"));
+      const readPath = import_node_fs4.default.existsSync(this.filePath) ? this.filePath : !process.env.DANMO_CONFIG_PATH?.trim() && !process.env.EX_AGENT_CONFIG_PATH?.trim() && import_node_fs4.default.existsSync(getLegacyStorePath()) ? getLegacyStorePath() : null;
+      if (!readPath) return;
+      const raw = JSON.parse(import_node_fs4.default.readFileSync(readPath, "utf8"));
       const customAgents = [];
       if (Array.isArray(raw.customAgents)) {
         for (const item of raw.customAgents) {
@@ -15797,7 +15804,7 @@ var AgentConfigStore = class {
   }
 };
 
-// src/adapters/cli-stubs.ts
+// packages/gateway/src/adapters/cli-stubs.ts
 var import_node_crypto3 = __toESM(require("node:crypto"), 1);
 var import_node_fs5 = __toESM(require("node:fs"), 1);
 var import_node_os5 = __toESM(require("node:os"), 1);
@@ -15947,7 +15954,7 @@ function materializeTempImages2(images) {
     return { paths: [], cleanup: () => {
     } };
   }
-  const tempDir = import_node_path6.default.join(import_node_os5.default.tmpdir(), "ex-agent-cli-images");
+  const tempDir = import_node_path6.default.join(import_node_os5.default.tmpdir(), "danmo-images");
   const createdPaths = [];
   try {
     import_node_fs5.default.mkdirSync(tempDir, { recursive: true });
@@ -16134,8 +16141,8 @@ var TurnBasedCliSession = class {
     const env = {
       ...process.env,
       ...this.extraEnv ?? {},
-      EX_AGENT_MCP_URL: this.ctx.mcpUrl,
-      EX_AGENT_MCP_TOKEN: this.ctx.token
+      DANMO_MCP_URL: this.ctx.mcpUrl,
+      DANMO_MCP_TOKEN: this.ctx.token
     };
     const cwd = this.ctx.cwd || import_node_os5.default.homedir();
     let hasOutput = false;
@@ -16305,9 +16312,9 @@ function createExternalCliScaffolds(getOverride) {
         `model_reasoning_effort="${thinkingLevel}"`,
         ...mcpUrl ? [
           "-c",
-          `mcp_servers.ex_agent_browser.url=${JSON.stringify(mcpUrl)}`,
+          `mcp_servers.danmo_browser.url=${JSON.stringify(mcpUrl)}`,
           "-c",
-          'mcp_servers.ex_agent_browser.bearer_token_env_var="EX_AGENT_MCP_TOKEN"'
+          'mcp_servers.danmo_browser.bearer_token_env_var="DANMO_MCP_TOKEN"'
         ] : [],
         ...imagePaths.flatMap((imgPath) => ["-i", imgPath]),
         "-"
@@ -16410,7 +16417,7 @@ function createExternalCliScaffolds(getOverride) {
   return [codexAdapter, cursorAdapter, hermesAdapter];
 }
 
-// src/adapters/demo-adapter.ts
+// packages/gateway/src/adapters/demo-adapter.ts
 var import_node_crypto4 = __toESM(require("node:crypto"), 1);
 var DEMO_MODELS = [
   { id: "demo-fast", label: "Demo Fast", supportsThinking: true },
@@ -16677,7 +16684,7 @@ async function streamTextChunks(text, signal, onDelta) {
   }
 }
 
-// src/adapters/pi-adapter.ts
+// packages/gateway/src/adapters/pi-adapter.ts
 var import_node_child_process3 = require("node:child_process");
 var import_node_crypto5 = __toESM(require("node:crypto"), 1);
 var import_node_fs6 = __toESM(require("node:fs"), 1);
@@ -16886,8 +16893,8 @@ var PiRpcSession = class {
     const env = {
       ...process.env,
       ...extraEnv,
-      EX_AGENT_MCP_URL: ctx.mcpUrl,
-      EX_AGENT_MCP_TOKEN: ctx.token
+      DANMO_MCP_URL: ctx.mcpUrl,
+      DANMO_MCP_TOKEN: ctx.token
     };
     const cwd = ctx.cwd || import_node_os6.default.homedir();
     const piArgs = ["--mode", "rpc"];
@@ -17231,7 +17238,7 @@ ${effectivePrompt}` : effectivePrompt;
   }
 };
 
-// src/adapters/registry.ts
+// packages/gateway/src/adapters/registry.ts
 var AdapterRegistry = class {
   adapters = /* @__PURE__ */ new Map();
   builtinIds = /* @__PURE__ */ new Set();
@@ -17313,7 +17320,7 @@ var AdapterRegistry = class {
   }
 };
 
-// src/agent-deploy-manager.ts
+// packages/gateway/src/agent-deploy-manager.ts
 var import_node_child_process4 = require("node:child_process");
 var import_node_crypto6 = __toESM(require("node:crypto"), 1);
 var import_node_fs7 = __toESM(require("node:fs"), 1);
@@ -17753,7 +17760,7 @@ var AgentDeployManager = class {
           const res = await fetch(scriptUrl, {
             signal: ac.signal,
             redirect: "follow",
-            headers: { "User-Agent": "ex-agent-cli-deployer/0.1.0" }
+            headers: { "User-Agent": "danmo-deployer/0.1.0" }
           });
           if (!res.ok) {
             throw new Error(`HTTP ${res.status} ${res.statusText}`);
@@ -17775,7 +17782,7 @@ var AgentDeployManager = class {
         }
         if (execCtx.cancelled) return;
         const ext = process.platform === "win32" ? ".ps1" : ".sh";
-        const tempScript = import_node_path8.default.join(import_node_os7.default.tmpdir(), `ex-agent-install-${job.jobId.slice(0, 8)}${ext}`);
+        const tempScript = import_node_path8.default.join(import_node_os7.default.tmpdir(), `danmo-install-${job.jobId.slice(0, 8)}${ext}`);
         import_node_fs7.default.writeFileSync(tempScript, scriptText, { encoding: "utf8", mode: 448 });
         const kb = (Buffer.byteLength(scriptText, "utf8") / 1024).toFixed(1);
         this.appendLog(job, "download", "info", `Downloaded ${kb} KB to ${tempScript}`);
@@ -18086,7 +18093,7 @@ ${res.stderr}`.trim();
           params: {
             protocolVersion: 1,
             clientCapabilities: {},
-            clientInfo: { name: "ex-agent-cli-verify", version: "0.1.0" }
+            clientInfo: { name: "danmo-verify", version: "0.1.0" }
           }
         });
         child.stdin?.write(`${initReq}
@@ -18259,7 +18266,7 @@ ${stdout}`;
   }
 };
 
-// src/browser-bridge.ts
+// packages/gateway/src/browser-bridge.ts
 var import_node_crypto7 = __toESM(require("node:crypto"), 1);
 var BrowserBridge = class {
   pending = /* @__PURE__ */ new Map();
@@ -18312,7 +18319,7 @@ var BrowserBridge = class {
   }
 };
 
-// src/mcp-server.ts
+// packages/gateway/src/mcp-server.ts
 var VALID_TOOLS = new Set(BROWSER_TOOL_DEFINITIONS.map((t) => t.name));
 var BuiltinMcpServer = class {
   constructor(bridge, token, touchActivity) {
@@ -18335,7 +18342,7 @@ var BuiltinMcpServer = class {
     }
     if (req.method === "GET") {
       this.writeJson(res, 200, {
-        name: "ex-agent-cli-browser-mcp",
+        name: "danmo-browser-mcp",
         version: "0.1.0",
         protocolVersion: "2025-03-26",
         transport: "streamable-http",
@@ -18405,7 +18412,7 @@ var BuiltinMcpServer = class {
                 tools: { listChanged: false }
               },
               serverInfo: {
-                name: "ex-agent-cli-browser-mcp",
+                name: "danmo-browser-mcp",
                 version: "0.1.0"
               }
             }
@@ -18535,7 +18542,7 @@ function readRequestBody(req, maxBytes = 10 * 1024 * 1024) {
   });
 }
 
-// src/remote-forward-manager.ts
+// packages/gateway/src/remote-forward-manager.ts
 var import_node_net = __toESM(require("node:net"), 1);
 var FORWARD_IDLE_TTL_MS = 30 * 60 * 1e3;
 var FORWARD_CLEANUP_INTERVAL_MS = 60 * 1e3;
@@ -19030,7 +19037,7 @@ var RemoteForwardManager = class {
   }
 };
 
-// src/remote-ssh-manager.ts
+// packages/gateway/src/remote-ssh-manager.ts
 var import_node_crypto8 = __toESM(require("node:crypto"), 1);
 var import_node_child_process5 = require("node:child_process");
 var import_node_fs8 = __toESM(require("node:fs"), 1);
@@ -19039,7 +19046,7 @@ var import_node_os8 = __toESM(require("node:os"), 1);
 var import_node_path9 = __toESM(require("node:path"), 1);
 var import_node_url2 = require("node:url");
 var import_meta2 = {};
-var DEFAULT_REMOTE_SERVER_DIR = "~/.ex-agent-server";
+var DEFAULT_REMOTE_SERVER_DIR = "~/.danmo-server";
 var DEFAULT_REMOTE_IDLE_MS = 30 * 60 * 1e3;
 function getModuleDir() {
   try {
@@ -19155,19 +19162,19 @@ function classifySshFailure(stderr, spawnErr) {
   return "unknown";
 }
 function createAskPassHelper() {
-  const dir = import_node_fs8.default.mkdtempSync(import_node_path9.default.join(import_node_os8.default.tmpdir(), "exagent-askpass-"));
+  const dir = import_node_fs8.default.mkdtempSync(import_node_path9.default.join(import_node_os8.default.tmpdir(), "danmo-askpass-"));
   const nodeExe = process.execPath;
   const isWin = process.platform === "win32";
   const scriptPath = import_node_path9.default.join(dir, isWin ? "askpass.cmd" : "askpass.sh");
   if (isWin) {
     const escapedNode = nodeExe.replaceAll("%", "%%");
     const content = `@echo off\r
-"${escapedNode}" -e "process.stdout.write((process.env.EX_AGENT_SSH_PASS || '') + '\\n')"\r
+"${escapedNode}" -e "process.stdout.write((process.env.DANMO_SSH_PASS || '') + '\\n')"\r
 `;
     import_node_fs8.default.writeFileSync(scriptPath, content, { encoding: "ascii" });
   } else {
     const content = `#!/bin/sh
-exec ${shellSingleQuote(nodeExe)} -e "process.stdout.write((process.env.EX_AGENT_SSH_PASS || '') + '\\n')"
+exec ${shellSingleQuote(nodeExe)} -e "process.stdout.write((process.env.DANMO_SSH_PASS || '') + '\\n')"
 `;
     import_node_fs8.default.writeFileSync(scriptPath, content, { encoding: "utf8", mode: 448 });
     import_node_fs8.default.chmodSync(scriptPath, 448);
@@ -19254,7 +19261,7 @@ NODE_BIN=""
 NODE_VER=""
 ${buildRemoteNodeFinderSnippet()}
 if ! find_node; then
-  printf 'EXAGENT_PROBE:{"ok":false,"reason":"node_not_found"}\\n'
+  printf 'DANMO_PROBE:{"ok":false,"reason":"node_not_found"}\\n'
   exit 0
 fi
 "$NODE_BIN" -e '
@@ -19304,7 +19311,7 @@ async function main() {
       }
     } catch {}
   }
-  console.log("EXAGENT_PROBE:" + JSON.stringify({
+  console.log("DANMO_PROBE:" + JSON.stringify({
     ok: true,
     homeDir: os.homedir(),
     serverDir,
@@ -19342,7 +19349,7 @@ mkdir -p "$SERVER_DIR"
 EXTRA_PATHS="$NODE_DIR:$HOME/.local/bin:$HOME/.cargo/bin:$HOME/.volta/bin:$HOME/.npm-global/bin:$HOME/.local/share/pnpm:/opt/homebrew/bin:/usr/local/bin"
 export PATH="$EXTRA_PATHS:$PATH"
 
-# Gracefully stop stale ex-agent server recorded in state.json (e.g., older bundle hash)
+# Gracefully stop stale danmo server recorded in state.json (e.g., older bundle hash)
 if [ -f "$STATE_PATH" ]; then
   OLD_PID=$("$NODE_BIN" -e 'try{const s=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));if(Number.isInteger(s.pid))console.log(s.pid);}catch{}' "$STATE_PATH" 2>/dev/null || true)
   if [ -n "$OLD_PID" ]; then
@@ -19353,7 +19360,7 @@ if [ -f "$STATE_PATH" ]; then
 fi
 
 # Launch detached background remote server (token passed via env, never on ps argv)
-EX_AGENT_GATEWAY_TOKEN=${shellSingleQuote(opts.token)} nohup "$NODE_BIN" "$BUNDLE_PATH"   --remote-server   --host 127.0.0.1   --port "$REQ_PORT"   --idle-ms "$IDLE_MS"   --state-file "$STATE_PATH"   --bundle-hash "$BUNDLE_HASH"   > "$LOG_PATH" 2>&1 < /dev/null &
+DANMO_GATEWAY_TOKEN=${shellSingleQuote(opts.token)} nohup "$NODE_BIN" "$BUNDLE_PATH"   --remote-server   --host 127.0.0.1   --port "$REQ_PORT"   --idle-ms "$IDLE_MS"   --state-file "$STATE_PATH"   --bundle-hash "$BUNDLE_HASH"   > "$LOG_PATH" 2>&1 < /dev/null &
 SERVER_PID=$!
 
 # Wait until state.json is written and local /health responds
@@ -19379,7 +19386,7 @@ async function main() {
     try {
       process.kill(expectedPid, 0);
     } catch {
-      console.log("EXAGENT_START:" + JSON.stringify({
+      console.log("DANMO_START:" + JSON.stringify({
         ok: false,
         reason: "Remote server exited unexpectedly during startup.",
         logTail: readLogTail()
@@ -19394,7 +19401,7 @@ async function main() {
             signal: AbortSignal.timeout(1500)
           });
           if (res.ok) {
-            console.log("EXAGENT_START:" + JSON.stringify({
+            console.log("DANMO_START:" + JSON.stringify({
               ok: true,
               pid: state.pid,
               port: state.port,
@@ -19407,7 +19414,7 @@ async function main() {
     }
     await new Promise((r) => setTimeout(r, 200));
   }
-  console.log("EXAGENT_START:" + JSON.stringify({
+  console.log("DANMO_START:" + JSON.stringify({
     ok: false,
     reason: "Timed out waiting for remote server health endpoint.",
     logTail: readLogTail()
@@ -19471,7 +19478,7 @@ var RemoteSshManager = class {
   sshBinary;
   sshArgsPrefix;
   constructor(options) {
-    this.sshBinary = options?.sshBinary ?? process.env.EX_AGENT_SSH_BIN ?? "ssh";
+    this.sshBinary = options?.sshBinary ?? process.env.DANMO_SSH_BIN ?? process.env.EX_AGENT_SSH_BIN ?? "ssh";
     this.sshArgsPrefix = options?.sshArgsPrefix ?? [];
   }
   hasActiveTunnels() {
@@ -19589,8 +19596,8 @@ fi
       if (askpass && hasPassword) {
         env.SSH_ASKPASS = askpass.scriptPath;
         env.SSH_ASKPASS_REQUIRE = "force";
-        env.DISPLAY = "exagent:0";
-        env.EX_AGENT_SSH_PASS = opts.password;
+        env.DISPLAY = "danmo:0";
+        env.DANMO_SSH_PASS = opts.password;
       }
       const child = (0, import_node_child_process5.spawn)(this.sshBinary, args, {
         stdio: ["pipe", "pipe", "pipe"],
@@ -19716,7 +19723,7 @@ fi
       }),
       timeoutMs: 2e4
     });
-    const probeLine = probeRes.stdout.split(/\r?\n/).find((line) => line.startsWith("EXAGENT_PROBE:"));
+    const probeLine = probeRes.stdout.split(/\r?\n/).find((line) => line.startsWith("DANMO_PROBE:"));
     if (!probeLine) {
       const code = classifySshFailure(probeRes.stderr, probeRes.spawnError);
       const detail = probeRes.spawnError?.code === "ENOENT" ? `OpenSSH client ("${this.sshBinary}") not found in PATH.` : probeRes.stderr.trim() || `SSH exited with code ${probeRes.exitCode ?? "unknown"}.`;
@@ -19728,7 +19735,7 @@ fi
       });
       return { ok: false, stage: "ssh", code, detail, stages };
     }
-    const probe = JSON.parse(probeLine.slice("EXAGENT_PROBE:".length));
+    const probe = JSON.parse(probeLine.slice("DANMO_PROBE:".length));
     if (!probe.ok) {
       const detail = probe.reason === "node_not_found" ? "Node.js >= 18 was not found on the remote host (checked PATH, nvm, fnm, volta, /usr/local/bin, /opt/homebrew/bin)." : probe.reason || "Remote host environment check failed.";
       stages.push({
@@ -19822,7 +19829,7 @@ fi
         }),
         timeoutMs: 25e3
       });
-      const startLine = startRes.stdout.split(/\r?\n/).find((line) => line.startsWith("EXAGENT_START:"));
+      const startLine = startRes.stdout.split(/\r?\n/).find((line) => line.startsWith("DANMO_START:"));
       if (!startLine) {
         const detail = startRes.stderr.trim() || `Failed to start remote server (exit ${startRes.exitCode ?? "unknown"}).`;
         stages.push({
@@ -19839,7 +19846,7 @@ fi
           stages
         };
       }
-      const started = JSON.parse(startLine.slice("EXAGENT_START:".length));
+      const started = JSON.parse(startLine.slice("DANMO_START:".length));
       if (!started.ok || !started.port || !started.token) {
         const detail = [started.reason, started.logTail].filter(Boolean).join("\n");
         stages.push({
@@ -19888,8 +19895,8 @@ fi
     if (askpass && hasPassword) {
       tunnelEnv.SSH_ASKPASS = askpass.scriptPath;
       tunnelEnv.SSH_ASKPASS_REQUIRE = "force";
-      tunnelEnv.DISPLAY = "exagent:0";
-      tunnelEnv.EX_AGENT_SSH_PASS = password;
+      tunnelEnv.DISPLAY = "danmo:0";
+      tunnelEnv.DANMO_SSH_PASS = password;
     }
     const tunnelChild = (0, import_node_child_process5.spawn)(this.sshBinary, tunnelArgs, {
       stdio: ["ignore", "ignore", "pipe"],
@@ -20006,7 +20013,7 @@ fi
   }
 };
 
-// src/workspace-fs.ts
+// packages/gateway/src/workspace-fs.ts
 var import_node_fs9 = __toESM(require("node:fs"), 1);
 var import_node_os9 = __toESM(require("node:os"), 1);
 var import_node_path10 = __toESM(require("node:path"), 1);
@@ -20393,7 +20400,7 @@ async function previewWorkspace(request) {
   }
 }
 
-// src/gateway-server.ts
+// packages/gateway/src/gateway-server.ts
 var LocalGatewayServer = class {
   host;
   requestedPort;
@@ -21515,13 +21522,13 @@ Content-Length: 0\r
   }
 };
 
-// src/mcp-stdio-relay.ts
+// packages/gateway/src/mcp-stdio-relay.ts
 var import_node_readline3 = __toESM(require("node:readline"), 1);
 function runMcpStdioRelay() {
-  const endpointUrl = process.env.EX_AGENT_MCP_URL;
-  const bearerToken = process.env.EX_AGENT_MCP_TOKEN;
+  const endpointUrl = process.env.DANMO_MCP_URL || process.env.EX_AGENT_MCP_URL;
+  const bearerToken = process.env.DANMO_MCP_TOKEN || process.env.EX_AGENT_MCP_TOKEN;
   if (!endpointUrl || !bearerToken) {
-    process.stderr.write("[ex-agent-mcp-relay] Missing EX_AGENT_MCP_URL or EX_AGENT_MCP_TOKEN\n");
+    process.stderr.write("[danmo-mcp-relay] Missing DANMO_MCP_URL or DANMO_MCP_TOKEN\n");
     process.exit(1);
   }
   let mcpSessionId = null;
@@ -21688,7 +21695,7 @@ function runMcpStdioRelay() {
   });
 }
 
-// src/native-messaging.ts
+// packages/gateway/src/native-messaging.ts
 var NativeMessagingChannel = class {
   constructor(onMessage) {
     this.onMessage = onMessage;
@@ -21750,7 +21757,7 @@ var NativeMessagingChannel = class {
   }
 };
 
-// src/cli.ts
+// packages/gateway/src/cli.ts
 var DEFAULT_REMOTE_SERVER_IDLE_MS = 30 * 60 * 1e3;
 function isLoopbackHost(host) {
   const normalized = host.trim().toLowerCase();
@@ -21763,7 +21770,7 @@ function parseArgs(argv) {
   let mcpStdioRelay = false;
   let host = "127.0.0.1";
   let port;
-  let token = process.env.EX_AGENT_GATEWAY_TOKEN || void 0;
+  let token = process.env.DANMO_GATEWAY_TOKEN || process.env.EX_AGENT_GATEWAY_TOKEN || void 0;
   let stateFile;
   let bundleHash;
   let explicitIdleMs;
@@ -21811,7 +21818,7 @@ function parseArgs(argv) {
     native = !process.stdin.isTTY;
     dev = !native;
   }
-  const defaultIdle = remoteServer ? DEFAULT_REMOTE_SERVER_IDLE_MS : Number(process.env.EX_AGENT_IDLE_MS ?? DEFAULT_IDLE_TIMEOUT_MS);
+  const defaultIdle = remoteServer ? DEFAULT_REMOTE_SERVER_IDLE_MS : Number(process.env.DANMO_IDLE_MS ?? process.env.EX_AGENT_IDLE_MS ?? DEFAULT_IDLE_TIMEOUT_MS);
   const idleMs = explicitIdleMs !== void 0 && Number.isFinite(explicitIdleMs) && explicitIdleMs > 0 ? explicitIdleMs : defaultIdle;
   return {
     dev,

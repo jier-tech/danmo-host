@@ -4,7 +4,7 @@ set -eu
 EXTENSION_ID=""
 BROWSER="auto"
 INSTALL_DIR="${XDG_DATA_HOME:-$HOME/.local/share}/danmo/host"
-REPO="${DANMO_HOST_REPO:-}"
+REPO="${DANMO_HOST_REPO:-jier-tech/danmo-host}"
 REF="main"
 BASE_URL=""
 IN_PLACE="0"
@@ -105,8 +105,7 @@ else
   else
     if [ -z "$BASE_URL" ]; then
       if [ -z "$REPO" ]; then
-        echo "[danmo-host] Remote install requires --repo '<owner>/danmo-host' (or --base-url '<url>')." >&2
-        exit 1
+        REPO="jier-tech/danmo-host"
       fi
       BASE_URL="https://raw.githubusercontent.com/$REPO/$REF"
     fi

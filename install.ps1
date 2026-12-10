@@ -75,7 +75,7 @@ if ($hasLocalFiles -and $InPlace) {
   } else {
     if (-not $BaseUrl) {
       if (-not $Repo) {
-        throw "Remote install requires -Repo '<owner>/danmo-host' (or -BaseUrl '<raw-or-release-base-url>')."
+        $Repo = 'jier-tech/danmo-host'
       }
       $BaseUrl = "https://raw.githubusercontent.com/$Repo/$Ref"
     }
