@@ -2,3 +2,5 @@
 *.sh text eol=lf
 *.mjs text eol=lf
 *.ps1 text eol=crlf
+dist/remote-gateway.cjs text eol=lf
+dist/remote-gateway.meta.json text eol=lf
