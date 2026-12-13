@@ -15062,6 +15062,7 @@ var AcpAgentSession = class {
   permissionModes = [];
   currentMode;
   activeTurnId = null;
+  permissionCalls = /* @__PURE__ */ new Map();
   aborted = false;
   disposed = false;
   alive = false;
@@ -15361,6 +15362,7 @@ var AcpAgentSession = class {
     this.activeTurnId = turnId;
     this.aborted = false;
     this.trackedTools.clear();
+    this.permissionCalls.clear();
     this.ctx.emit({
       type: "turn.started",
       sessionId: this.sessionId,
@@ -15450,6 +15452,7 @@ ${stderrHint}` : rawMessage;
       tempImages.cleanup();
       if (this.activeTurnId === turnId) {
         this.activeTurnId = null;
+        this.permissionCalls.clear();
       }
     }
   }
@@ -15492,13 +15495,6 @@ ${stderrHint}` : rawMessage;
     for (const [permissionRequestId, pending] of this.pendingPermissions.entries()) {
       this.pendingPermissions.delete(permissionRequestId);
       pending.resolve({ cancelled: true });
-      this.ctx.emit({
-        type: "permission.resolved",
-        sessionId: this.sessionId,
-        permissionRequestId,
-        cancelled: true,
-        timestamp: Date.now()
-      });
     }
   }
   handleSessionUpdate(notification) {
@@ -15632,13 +15628,35 @@ ${stderrHint}` : rawMessage;
     }
   }
   async handlePermissionRequest(params, signal) {
-    if (this.ctx.probeSignal) return { outcome: { outcome: "cancelled" } };
+    if (this.ctx.probeSignal || signal.aborted) return { outcome: { outcome: "cancelled" } };
+    const call = params.toolCall;
+    if (!this.activeTurnId || !call.toolCallId || this.trackedTools.get(call.toolCallId)?.completedEmitted) {
+      return this.askPermission(params, signal);
+    }
+    const key = JSON.stringify([this.activeTurnId, params.sessionId, call, params.options]);
+    const existing = this.permissionCalls.get(key);
+    if (existing) {
+      const result = await existing;
+      return signal.aborted ? { outcome: { outcome: "cancelled" } } : result;
+    }
+    const pending = this.askPermission(params, signal);
+    this.permissionCalls.set(key, pending);
+    try {
+      const result = await pending;
+      if (result.outcome.outcome === "cancelled") this.permissionCalls.delete(key);
+      return result;
+    } catch (error2) {
+      this.permissionCalls.delete(key);
+      throw error2;
+    }
+  }
+  async askPermission(params, signal) {
     const toolName = params.toolCall.name || void 0;
     const title = params.toolCall.title || toolName || "Tool permission request";
     const kind = params.toolCall.kind || void 0;
-    const labelToCheck = `${toolName ?? ""} ${title}`;
+    const labelToCheck = toolName || title;
     if (READONLY_BROWSER_MCP_RE.test(labelToCheck)) {
-      const allowOpt = params.options.find((opt) => opt.kind === "allow_once") ?? params.options.find((opt) => opt.kind === "allow_always");
+      const allowOpt = params.options.find((opt) => opt.kind === "allow_once");
       if (allowOpt) {
         const autoId = import_node_crypto3.default.randomUUID();
         this.ctx.emit({
@@ -15666,13 +15684,6 @@ ${stderrHint}` : rawMessage;
       const onAbort = () => {
         if (this.pendingPermissions.delete(permissionRequestId)) {
           resolve({ cancelled: true });
-          this.ctx.emit({
-            type: "permission.resolved",
-            sessionId: this.sessionId,
-            permissionRequestId,
-            cancelled: true,
-            timestamp: Date.now()
-          });
         }
       };
       signal.addEventListener("abort", onAbort, { once: true });
@@ -17437,6 +17448,7 @@ var PiRpcSession = class {
   sessionId;
   child;
   activeTurnId = null;
+  steering = /* @__PURE__ */ new Map();
   turnHasDelta = false;
   turnErrorEmitted = false;
   turnDoneEmitted = false;
@@ -17520,6 +17532,23 @@ ${effectivePrompt}` : effectivePrompt;
       }
     });
   }
+  async steer(turnId, prompt) {
+    if (!turnId || this.activeTurnId !== turnId || !this.isAlive()) throw new Error("Pi turn is no longer active.");
+    const id = "steer-" + import_node_crypto6.default.randomUUID();
+    await new Promise((resolve, reject) => {
+      const finish = (error2) => {
+        if (!this.steering.delete(id)) return;
+        clearTimeout(timer);
+        if (error2) reject(new Error(error2));
+        else resolve();
+      };
+      const timer = setTimeout(() => finish("Pi did not acknowledge steering."), 8e3);
+      this.steering.set(id, finish);
+      this.child.stdin.write(JSON.stringify({ id, type: "steer", message: prompt }) + "\n", (err) => {
+        if (err) finish(err.message);
+      });
+    });
+  }
   async abort() {
     if (!this.isAlive()) return;
     try {
@@ -17532,6 +17561,7 @@ ${effectivePrompt}` : effectivePrompt;
     }
   }
   async dispose() {
+    for (const finish of this.steering.values()) finish("Pi session closed.");
     this.disposed = true;
     this.alive = false;
     try {
@@ -17626,6 +17656,10 @@ ${effectivePrompt}` : effectivePrompt;
       return;
     }
     const eventType = String(raw.type ?? "");
+    if (eventType === "response" && typeof raw.id === "string" && raw.id.startsWith("steer-")) {
+      this.steering.get(raw.id)?.(raw.success === true ? void 0 : String(raw.error ?? "Pi rejected steering."));
+      return;
+    }
     if (raw.id === "danmo-history" && raw.command === "get_state") {
       const id = raw.data?.sessionId;
       if (id) {
@@ -17710,6 +17744,7 @@ ${effectivePrompt}` : effectivePrompt;
       return;
     }
     if (eventType === "agent_end" || eventType === "agent_settled") {
+      if (eventType === "agent_end" && raw.willRetry === true) return;
       if (Array.isArray(raw.messages)) {
         for (let i = raw.messages.length - 1; i >= 0; i -= 1) {
           const item = raw.messages[i];
@@ -17719,7 +17754,8 @@ ${effectivePrompt}` : effectivePrompt;
           }
         }
       }
-      this.finishTurn(this.turnErrorEmitted ? "error" : "stop");
+      if (eventType === "agent_end" && typeof raw.willRetry === "boolean") return;
+      this.finishTurn(raw.aborted === true ? "aborted" : this.turnErrorEmitted ? "error" : "stop");
       return;
     }
     if (eventType === "response" && raw.success === false) {
@@ -21111,6 +21147,7 @@ var LocalGatewayServer = class {
       port: this.boundPort,
       mcpUrl: this.getInternalMcpUrl(),
       sessionHistory: true,
+      piSteering: true,
       version: DANMO_VERSION,
       protocolVersion: GATEWAY_PROTOCOL,
       connectedClients: this.clients.size,
@@ -22142,6 +22179,18 @@ Content-Length: 0\r
             }
           });
         });
+        return;
+      }
+      case "session.steer": {
+        const { requestId, sessionId } = msg;
+        const session = this.sessions.get(sessionId);
+        try {
+          if (!session?.steer || !msg.prompt?.trim()) throw new Error("Steering is unavailable.");
+          await session.steer(msg.turnId, msg.prompt);
+          this.sendTo(ctx.socket, { type: "session.steer.result", requestId, sessionId, accepted: true });
+        } catch (error2) {
+          this.sendTo(ctx.socket, { type: "session.steer.result", requestId, sessionId, accepted: false, error: String(error2) });
+        }
         return;
       }
       case "session.abort": {
