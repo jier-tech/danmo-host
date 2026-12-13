@@ -16127,6 +16127,10 @@ function isNewer(current, latest) {
   }
   return false;
 }
+function parseVersion(output) {
+  const text = (0, import_node_util2.stripVTControlCharacters)(output);
+  return (text.match(/^codex(?:-cli)?\s+v?(\d+\.\d+\.\d+)(?=\s|$)/im) ?? text.match(/(?:^|\s)v?(\d+\.\d+\.\d+)(?=\s|$)/i))?.[1];
+}
 function installedVersion(executable) {
   return new Promise((resolve) => {
     const child = spawnResolved(executable, ["--version"], { cwd: import_node_os6.default.homedir(), env: process.env });
@@ -16147,8 +16151,7 @@ function installedVersion(executable) {
     });
     child.once("close", (code) => {
       clearTimeout(timer);
-      const version2 = (0, import_node_util2.stripVTControlCharacters)(output).match(/(?:^|\s)v?(\d+\.\d+\.\d+)(?=\s|$)/i);
-      resolve(code === 0 ? version2?.[1] : void 0);
+      resolve(code === 0 ? parseVersion(output) : void 0);
     });
   });
 }
@@ -16505,6 +16508,48 @@ var TurnBasedCliAdapter = class {
   }
   spec;
   getOverride;
+  codexChoice;
+  // Windows can put the desktop or VS Code binary ahead of the npm shim.
+  // Only compare known installations, never replace an explicit user selection.
+  async locate(executable, env, index) {
+    const first = resolveExecutable(executable, env, index);
+    if (!first || this.id !== "codex" || process.platform !== "win32" || this.getOverride?.()?.executable) return first;
+    const dirs = [getManagedToolsBinDir()];
+    if (env.APPDATA) dirs.push(import_node_path7.default.join(env.APPDATA, "npm"));
+    if (env.npm_config_prefix && import_node_path7.default.isAbsolute(env.npm_config_prefix)) dirs.push(env.npm_config_prefix);
+    const candidates = /* @__PURE__ */ new Set([first]);
+    const stamps = [];
+    for (const dir of dirs) {
+      const manifest = import_node_path7.default.join(dir, "node_modules", "@openai", "codex", "package.json");
+      const shim = import_node_path7.default.join(dir, "codex.cmd");
+      if (!import_node_fs5.default.existsSync(manifest) || !import_node_fs5.default.existsSync(shim)) continue;
+      candidates.add(shim);
+      stamps.push(manifest);
+    }
+    if (candidates.size === 1) return first;
+    const paths = [...candidates];
+    const key = JSON.stringify([...paths, ...stamps].map((p) => {
+      try {
+        return [p, import_node_fs5.default.statSync(p).mtimeMs];
+      } catch {
+        return [p, null];
+      }
+    }));
+    if (this.codexChoice?.key === key && this.codexChoice.expires > Date.now()) return this.codexChoice.result;
+    const result = Promise.all(paths.map((p) => installedVersion(p).catch(() => void 0))).then((versions) => {
+      let best = 0;
+      for (let i = 1; i < versions.length; i++) {
+        const version2 = versions[i];
+        if (version2 && isNewer(versions[best] ?? "", version2)) best = i;
+      }
+      return paths[best];
+    });
+    this.codexChoice = { key, expires: Date.now() + 6e4, result };
+    return result;
+  }
+  resetExecutableCache() {
+    this.codexChoice = void 0;
+  }
   id;
   name;
   description;
@@ -16519,7 +16564,7 @@ var TurnBasedCliAdapter = class {
   async readModelCatalog(ctx) {
     const binary = this.resolveBinary();
     const env = { ...process.env, ...binary.env };
-    const resolved = resolveExecutable(binary.executable, env);
+    const resolved = await this.locate(binary.executable, env);
     if (!resolved) throw new Error("CLI not found.");
     const defaults = this.spec.getModelsAndDefaults(env);
     if (this.id === "hermes") {
@@ -16536,7 +16581,7 @@ var TurnBasedCliAdapter = class {
   }
   async getInfo(index) {
     const { executable, env } = this.resolveBinary();
-    const resolvedPath = resolveExecutable(executable, { ...process.env, ...env }, index);
+    const resolvedPath = await this.locate(executable, { ...process.env, ...env }, index);
     const available = Boolean(resolvedPath);
     const { models, defaultModel, thinkingLevels, defaultThinkingLevel } = this.spec.getModelsAndDefaults({ ...process.env, ...env });
     return {
@@ -16564,7 +16609,7 @@ var TurnBasedCliAdapter = class {
   }
   async createSession(ctx) {
     const { executable, env } = this.resolveBinary();
-    const resolvedPath = resolveExecutable(executable, { ...process.env, ...env });
+    const resolvedPath = await this.locate(executable, { ...process.env, ...env });
     if (!resolvedPath) {
       throw new Error(`\`${executable}\` CLI was not found in PATH.`);
     }
@@ -18053,6 +18098,7 @@ var AgentDeployManager = class {
       job.recipeId = customCommand ? "custom" : selectedRecipe?.id;
       job.command = customCommand || selectedRecipe?.command;
       let useManagedNpmPrefix = false;
+      let expectedCodex;
       if (!customCommand && selectedRecipe?.kind === "npm") {
         const npmBin = resolveExecutable("npm");
         if (!npmBin) {
@@ -18160,10 +18206,19 @@ var AgentDeployManager = class {
           );
           return;
         }
-        this.appendLog(job, "download", "info", `$ npm cache add ${pkg}`);
+        if (job.adapterId === "codex") {
+          const advertised = this.registry.updates.decorate(initialInfo).cliUpdate?.latest;
+          if (!/^\d+\.\d+\.\d+$/.test(resolvedVersion) || advertised && isNewer(resolvedVersion, advertised)) {
+            this.failJob(job, "download", `npm returned ${resolvedVersion || "no version"} for Codex, expected ${advertised || "a stable version"}. Check the npm registry or mirror.`);
+            return;
+          }
+          expectedCodex = resolvedVersion;
+        }
+        const installSpec = expectedCodex ? `${pkg}@${expectedCodex}` : pkg;
+        this.appendLog(job, "download", "info", `$ npm cache add ${installSpec}`);
         const cacheRes = await this.runCommand(
           npmBin,
-          ["cache", "add", pkg],
+          ["cache", "add", installSpec],
           { stage: "download", timeoutMs: 12e4 },
           job,
           execCtx
@@ -18189,7 +18244,7 @@ var AgentDeployManager = class {
         if (useManagedNpmPrefix) {
           installArgs.push("--prefix", getManagedToolsPrefix());
         }
-        installArgs.push(pkg);
+        installArgs.push(installSpec);
         this.setStage(job, "install", "running", `Installing ${pkg}...`, 35);
         this.appendLog(job, "install", "info", `$ npm ${installArgs.join(" ")}`);
         const installRes = await this.runCommand(
@@ -18321,8 +18376,10 @@ var AgentDeployManager = class {
         this.setStage(job, "install", "done", "Installation completed", 100);
       }
       if (execCtx.cancelled) return;
-      await this.callbacks.onAdaptersChanged(job.adapterId);
-      await this.runTestStage(job, execCtx, adapter);
+      adapter.resetExecutableCache?.();
+      if (!expectedCodex) await this.callbacks.onAdaptersChanged(job.adapterId);
+      await this.runTestStage(job, execCtx, adapter, expectedCodex);
+      if (expectedCodex && job.status === "failed") await this.callbacks.onAdaptersChanged(job.adapterId);
     } catch (err) {
       if (execCtx.cancelled) return;
       const msg = err instanceof Error ? err.message : String(err);
@@ -18332,7 +18389,7 @@ var AgentDeployManager = class {
       this.executions.delete(job.jobId);
     }
   }
-  async runTestStage(job, execCtx, adapter) {
+  async runTestStage(job, execCtx, adapter, expectedCodex) {
     this.setStage(job, "test", "running", "Locating installed executable...", 20);
     let info = await adapter.getInfo();
     if (execCtx.cancelled) return;
@@ -18356,11 +18413,18 @@ var AgentDeployManager = class {
     job.resolvedPath = resolvedPath;
     this.appendLog(job, "test", "info", `Detected binary: ${resolvedPath}`);
     this.setStage(job, "test", "running", "Verifying executable (--version)...", 50);
-    const versionProbe = await this.probeVersion(resolvedPath, job, execCtx);
+    const versionProbe = await this.probeVersion(resolvedPath, job, execCtx, !!expectedCodex);
     if (execCtx.cancelled) return;
     if (versionProbe.output) {
       job.versionOutput = versionProbe.output;
       this.appendLog(job, "test", "info", `Version check: ${versionProbe.output}`);
+    }
+    if (expectedCodex) {
+      const current = versionProbe.ok && parseVersion(versionProbe.output ?? "");
+      if (!current || isNewer(current, expectedCodex)) {
+        this.failJob(job, "test", `Codex ${expectedCodex} was requested, but ${resolvedPath} reports ${current || "an unknown version"}. Check PATH or the configured executable.`);
+        return;
+      }
     }
     let testSummary = versionProbe.ok ? `CLI verified (${versionProbe.output || import_node_path10.default.basename(resolvedPath)})` : "";
     let warning;
@@ -18445,8 +18509,8 @@ var AgentDeployManager = class {
     }
     return { writable: true, prefix };
   }
-  async probeVersion(resolvedPath, job, execCtx) {
-    const attempts = [["--version"], ["-v"], ["--help"]];
+  async probeVersion(resolvedPath, job, execCtx, strict = false) {
+    const attempts = strict ? [["--version"]] : [["--version"], ["-v"], ["--help"]];
     let lastErr = "";
     for (const args of attempts) {
       if (execCtx.cancelled) return { ok: false, error: "Cancelled" };
@@ -18465,7 +18529,7 @@ ${res.stderr}`.trim();
       if (res.code === 0) {
         return {
           ok: true,
-          output: firstLine ? firstLine.slice(0, 120) : "exit 0"
+          output: strict ? parseVersion(combined) : firstLine ? firstLine.slice(0, 120) : "exit 0"
         };
       }
       lastErr = firstLine || `Exited with code ${String(res.code)}`;
