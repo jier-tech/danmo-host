@@ -24,6 +24,10 @@ danmo-host/
 - **Node.js ≥ 20**（Windows 可运行 `winget install OpenJS.NodeJS.LTS`，macOS 可运行 `brew install node`）
 - 已在 Chrome / Edge / Brave 中加载扩展并获取 32 位扩展 ID（可在扩展侧边栏“本机引导”或 `chrome://extensions` 中查看）
 
+## Windows 一键构建扩展
+
+将扩展源码 `danmo` 与本仓库 `danmo-host` 放在同一父目录，并在 `danmo` 中准备好 Node.js、pnpm 和项目依赖。双击本仓库的 `build-extension.bat`，脚本会重新构建共享包和扩展，产物位于 `danmo\extension_pack`。首次安装时，在 `chrome://extensions` 开启开发者模式并选择“加载已解压的扩展程序”，指定该目录；更新后在扩展管理页面点击对应扩展的刷新按钮。
+
 ## 方式一：远程一行命令安装（无需克隆仓库）
 
 仓库地址：https://github.com/jier-tech/danmo-host  
