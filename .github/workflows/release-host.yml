@@ -1,0 +1,74 @@
+name: Release remote Host
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing matching tag in danmo and danmo-host (vMAJOR.MINOR.PATCH)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag }}
+    steps:
+      - name: Require a canonical version on the default branch
+        run: |
+          test "$GITHUB_REF_NAME" = "main"
+          [[ "$TAG" =~ ^v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+          path: danmo-host
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: jier-tech/danmo
+          ref: refs/tags/${{ inputs.tag }}
+          path: danmo
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: danmo/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - working-directory: danmo
+        run: |
+          node -e "for(const f of ['../danmo-host/package.json','./package.json','./packages/gateway/package.json','./packages/shared/package.json','./packages/extension/package.json','./packages/extension/public/manifest.json']) if('v'+require(f).version!==process.env.TAG) throw Error(f)"
+          grep -Eq "^##[[:space:]]+$TAG([[:space:]]|$)" CHANGELOG.md
+          pnpm install --frozen-lockfile
+          pnpm typecheck
+          pnpm build
+          pnpm verify:auth
+          pnpm verify:remote-ssh
+          pnpm verify:remote-host
+          pnpm host:sync
+          pnpm host:check
+          cd ../danmo-host/dist
+          sha256sum -c SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: verified-host
+          path: |
+            danmo-host/dist/remote-gateway.cjs
+            danmo-host/dist/remote-gateway.meta.json
+            danmo-host/dist/SHA256SUMS
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: verified-host
+      - name: Create a new release only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+        run: |
+          sha256sum -c SHA256SUMS
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --title "$TAG" --generate-notes remote-gateway.cjs remote-gateway.meta.json SHA256SUMS

@@ -1,7 +1,9 @@
 {
-  "hash": "6d99c01f6de9a54b",
-  "size": 8804501,
-  "builtAt": "2026-12-15T16:06:06.579Z",
-  "sha256": "6d99c01f6de9a54bd3a2a711d9c61557aa116a1e152dec7a3e077d017bf4269a",
-  "sourceSha256": "3a6e109cf3a7d703df792f8db5cd4dc1d36c807a128f58b3a396406002fbf2c0"
+  "version": "0.1.0",
+  "protocolVersion": 1,
+  "sha256": "2ff3df70d745ece8bf78d9521f384427f791bd380648737dbc4b4dfb4c7579b2",
+  "hash": "2ff3df70d745ece8",
+  "size": 8878779,
+  "builtAt": "2026-12-16T17:00:22.676Z",
+  "sourceSha256": "bb5d591f7107ee33349d9d01c0fd05dee9a6535fac0b32204ca1d3eaccd7253d"
 }
