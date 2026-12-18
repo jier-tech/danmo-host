@@ -44,7 +44,7 @@ async function download(url, max) {
 function validate(meta) {
   if (!meta || !tagPattern.test('v' + meta.version) || !Number.isInteger(meta.protocolVersion) ||
       !/^[a-f0-9]{64}$/.test(meta.sha256) || meta.hash !== meta.sha256.slice(0, 16) ||
-      !Number.isInteger(meta.size) || meta.size <= 0 || meta.size > 16 * 1024 * 1024) fail('Invalid Host metadata');
+      !Number.isInteger(meta.size) || meta.size <= 0 || meta.size > 32 * 1024 * 1024) fail('Invalid Host metadata');
   return meta;
 }
 
